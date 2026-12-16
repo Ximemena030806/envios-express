@@ -1,0 +1,11 @@
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\bin\Debug\net8.0\NexusFlow.Core.deps.json
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\bin\Debug\net8.0\NexusFlow.Core.dll
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\bin\Debug\net8.0\NexusFlow.Core.pdb
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\obj\Debug\net8.0\NexusFlow.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\obj\Debug\net8.0\NexusFlow.Core.AssemblyInfoInputs.cache
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\obj\Debug\net8.0\NexusFlow.Core.AssemblyInfo.cs
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\obj\Debug\net8.0\NexusFlow.Core.csproj.CoreCompileInputs.cache
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\obj\Debug\net8.0\NexusFlow.Core.dll
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\obj\Debug\net8.0\refint\NexusFlow.Core.dll
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\obj\Debug\net8.0\NexusFlow.Core.pdb
+C:\Users\Ximen\OneDrive\Escritorio\Envios-Express\NexusFlow.Core\obj\Debug\net8.0\ref\NexusFlow.Core.dll

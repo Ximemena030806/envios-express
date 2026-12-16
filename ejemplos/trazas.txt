@@ -1,0 +1,13 @@
+NexoCarga · recorrido sugerido: 11 km · Base Aurora → Nodo Lumen → Nodo Vértice → Destino Olivo
+Base Aurora|0|—|Nodo Brisa ∞ → 7 · Nodo Prisma ∞ → 6 · Nodo Lumen ∞ → 4
+Nodo Lumen|4|Base Aurora|Nodo Vértice ∞ → 7
+Nodo Prisma|6|Base Aurora|Nodo Delta ∞ → 8
+Nodo Brisa|7|Base Aurora|
+Nodo Vértice|7|Nodo Lumen|Destino Olivo ∞ → 11
+Nodo Delta|8|Nodo Prisma|Destino Naranja ∞ → 11
+Destino Olivo|11|Nodo Vértice|
+NX-3002|1084276089|57|NX-3002|True
+NX-3001|1033943232|0|NX-3001|True
+NX-3012|1453236612|4|NX-3012|True
+NX-9999|1412025188|36|NX-3034|False
+Cierre Base Aurora–Nodo Lumen: 13 km.
