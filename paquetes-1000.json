@@ -1,0 +1,8002 @@
+[
+  {
+    "guia": "EX-100001",
+    "cliente": "Alejandro Vargas Campos",
+    "codigoPostal": "97197",
+    "destino": 2,
+    "peso": 0.5,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100002",
+    "cliente": "Natalia Sánchez Flores",
+    "codigoPostal": "90362",
+    "destino": 1,
+    "peso": 1.23,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100003",
+    "cliente": "Fernanda Flores Ortega",
+    "codigoPostal": "23240",
+    "destino": 3,
+    "peso": 1.96,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100004",
+    "cliente": "Lucía Ortega Luna",
+    "codigoPostal": "65665",
+    "destino": 4,
+    "peso": 2.69,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100005",
+    "cliente": "Jorge Morales Vega",
+    "codigoPostal": "07321",
+    "destino": 4,
+    "peso": 3.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100006",
+    "cliente": "Ricardo Silva Cabrera",
+    "codigoPostal": "79143",
+    "destino": 2,
+    "peso": 4.15,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100007",
+    "cliente": "Eduardo Ramírez Castro",
+    "codigoPostal": "05680",
+    "destino": 2,
+    "peso": 4.88,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100008",
+    "cliente": "Daniel Pérez Morales",
+    "codigoPostal": "71841",
+    "destino": 2,
+    "peso": 5.61,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100009",
+    "cliente": "Daniel Ortega Luna",
+    "codigoPostal": "86717",
+    "destino": 4,
+    "peso": 6.34,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100010",
+    "cliente": "Eduardo Luna Cárdenas",
+    "codigoPostal": "35781",
+    "destino": 4,
+    "peso": 7.07,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100011",
+    "cliente": "Jorge Cruz Salazar",
+    "codigoPostal": "46361",
+    "destino": 3,
+    "peso": 7.8,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100012",
+    "cliente": "Fernanda Salazar Díaz",
+    "codigoPostal": "08455",
+    "destino": 2,
+    "peso": 8.53,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100013",
+    "cliente": "Jorge Rivera Navarro",
+    "codigoPostal": "07070",
+    "destino": 2,
+    "peso": 9.26,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100014",
+    "cliente": "Miguel Luna Cárdenas",
+    "codigoPostal": "13291",
+    "destino": 1,
+    "peso": 9.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100015",
+    "cliente": "Valentina Ramírez Castro",
+    "codigoPostal": "74834",
+    "destino": 4,
+    "peso": 10.72,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100016",
+    "cliente": "Ricardo González Torres",
+    "codigoPostal": "12853",
+    "destino": 3,
+    "peso": 11.45,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100017",
+    "cliente": "Jorge Martínez Ruiz",
+    "codigoPostal": "39221",
+    "destino": 4,
+    "peso": 12.18,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100018",
+    "cliente": "Mariana López Ramírez",
+    "codigoPostal": "18314",
+    "destino": 1,
+    "peso": 12.91,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100019",
+    "cliente": "Renata Castillo Rojas",
+    "codigoPostal": "22004",
+    "destino": 1,
+    "peso": 13.64,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100020",
+    "cliente": "Ricardo Flores Ortega",
+    "codigoPostal": "83865",
+    "destino": 1,
+    "peso": 14.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100021",
+    "cliente": "Sebastián Campos Serrano",
+    "codigoPostal": "67644",
+    "destino": 1,
+    "peso": 15.1,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100022",
+    "cliente": "Andrés Castillo Rojas",
+    "codigoPostal": "72104",
+    "destino": 2,
+    "peso": 15.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100023",
+    "cliente": "Alejandro Flores Ortega",
+    "codigoPostal": "51871",
+    "destino": 4,
+    "peso": 16.56,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100024",
+    "cliente": "Mateo López Ramírez",
+    "codigoPostal": "89857",
+    "destino": 1,
+    "peso": 17.29,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100025",
+    "cliente": "Gabriel Vargas Campos",
+    "codigoPostal": "85440",
+    "destino": 3,
+    "peso": 18.02,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100026",
+    "cliente": "Fernando Aguilar Méndez",
+    "codigoPostal": "67480",
+    "destino": 4,
+    "peso": 18.75,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100027",
+    "cliente": "Daniela Cruz Salazar",
+    "codigoPostal": "20492",
+    "destino": 3,
+    "peso": 19.48,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100028",
+    "cliente": "Diego Ramírez Castro",
+    "codigoPostal": "82888",
+    "destino": 1,
+    "peso": 20.21,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100029",
+    "cliente": "Paola Salazar Díaz",
+    "codigoPostal": "04677",
+    "destino": 2,
+    "peso": 20.94,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100030",
+    "cliente": "Lucía Pineda Soto",
+    "codigoPostal": "47657",
+    "destino": 3,
+    "peso": 21.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100031",
+    "cliente": "Eduardo Gutiérrez Pineda",
+    "codigoPostal": "23364",
+    "destino": 1,
+    "peso": 22.4,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100032",
+    "cliente": "Javier Mendoza Aguilar",
+    "codigoPostal": "29861",
+    "destino": 4,
+    "peso": 23.13,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100033",
+    "cliente": "Daniel Navarro Silva",
+    "codigoPostal": "67172",
+    "destino": 2,
+    "peso": 23.86,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100034",
+    "cliente": "Fernanda Vega Fuentes",
+    "codigoPostal": "11234",
+    "destino": 3,
+    "peso": 24.59,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100035",
+    "cliente": "Camila Vargas Campos",
+    "codigoPostal": "45296",
+    "destino": 2,
+    "peso": 0.82,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100036",
+    "cliente": "Sebastián Martínez Ruiz",
+    "codigoPostal": "91821",
+    "destino": 2,
+    "peso": 1.55,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100037",
+    "cliente": "Andrés Reyes Herrera",
+    "codigoPostal": "12526",
+    "destino": 2,
+    "peso": 2.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100038",
+    "cliente": "Gabriel García López",
+    "codigoPostal": "43498",
+    "destino": 2,
+    "peso": 3.01,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100039",
+    "cliente": "Javier Ortega Luna",
+    "codigoPostal": "61068",
+    "destino": 1,
+    "peso": 3.74,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100040",
+    "cliente": "Valentina Gutiérrez Pineda",
+    "codigoPostal": "67913",
+    "destino": 2,
+    "peso": 4.47,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100041",
+    "cliente": "Natalia Cruz Salazar",
+    "codigoPostal": "30878",
+    "destino": 3,
+    "peso": 5.2,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100042",
+    "cliente": "Sebastián Vargas Campos",
+    "codigoPostal": "81673",
+    "destino": 3,
+    "peso": 5.93,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100043",
+    "cliente": "Miguel Rojas Beltrán",
+    "codigoPostal": "52707",
+    "destino": 1,
+    "peso": 6.66,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100044",
+    "cliente": "Sofía Cruz Salazar",
+    "codigoPostal": "48716",
+    "destino": 4,
+    "peso": 7.39,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100045",
+    "cliente": "Natalia Luna Cárdenas",
+    "codigoPostal": "08607",
+    "destino": 4,
+    "peso": 8.12,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100046",
+    "cliente": "Eduardo Gutiérrez Pineda",
+    "codigoPostal": "30222",
+    "destino": 4,
+    "peso": 8.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100047",
+    "cliente": "Fernanda Fuentes Ibarra",
+    "codigoPostal": "09537",
+    "destino": 4,
+    "peso": 9.58,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100048",
+    "cliente": "Miguel Gutiérrez Pineda",
+    "codigoPostal": "50392",
+    "destino": 2,
+    "peso": 10.31,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100049",
+    "cliente": "Renata Ramírez Castro",
+    "codigoPostal": "64334",
+    "destino": 3,
+    "peso": 11.04,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100050",
+    "cliente": "Mateo Hernández Cruz",
+    "codigoPostal": "06738",
+    "destino": 3,
+    "peso": 11.77,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100051",
+    "cliente": "Mariana Sánchez Flores",
+    "codigoPostal": "75263",
+    "destino": 4,
+    "peso": 12.5,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100052",
+    "cliente": "Valentina Cruz Salazar",
+    "codigoPostal": "75981",
+    "destino": 1,
+    "peso": 13.23,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100053",
+    "cliente": "Miguel Ortega Luna",
+    "codigoPostal": "10650",
+    "destino": 2,
+    "peso": 13.96,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100054",
+    "cliente": "Sofía Navarro Silva",
+    "codigoPostal": "34657",
+    "destino": 3,
+    "peso": 14.69,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100055",
+    "cliente": "Isabella Ortega Luna",
+    "codigoPostal": "93709",
+    "destino": 1,
+    "peso": 15.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100056",
+    "cliente": "Daniel Herrera León",
+    "codigoPostal": "11770",
+    "destino": 2,
+    "peso": 16.15,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100057",
+    "cliente": "Alejandro Luna Cárdenas",
+    "codigoPostal": "03738",
+    "destino": 3,
+    "peso": 16.88,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100058",
+    "cliente": "Paola Rivera Navarro",
+    "codigoPostal": "06722",
+    "destino": 3,
+    "peso": 17.61,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100059",
+    "cliente": "Carlos Martínez Ruiz",
+    "codigoPostal": "36085",
+    "destino": 3,
+    "peso": 18.34,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100060",
+    "cliente": "Sofía Pineda Soto",
+    "codigoPostal": "85825",
+    "destino": 1,
+    "peso": 19.07,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100061",
+    "cliente": "Diego Herrera León",
+    "codigoPostal": "14322",
+    "destino": 4,
+    "peso": 19.8,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100062",
+    "cliente": "Renata López Ramírez",
+    "codigoPostal": "70086",
+    "destino": 2,
+    "peso": 20.53,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100063",
+    "cliente": "Fernando Gutiérrez Pineda",
+    "codigoPostal": "45638",
+    "destino": 2,
+    "peso": 21.26,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100064",
+    "cliente": "Emilio Aguilar Méndez",
+    "codigoPostal": "26579",
+    "destino": 3,
+    "peso": 21.99,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100065",
+    "cliente": "Mateo Reyes Herrera",
+    "codigoPostal": "94494",
+    "destino": 3,
+    "peso": 22.72,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100066",
+    "cliente": "Eduardo Flores Ortega",
+    "codigoPostal": "54539",
+    "destino": 4,
+    "peso": 23.45,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100067",
+    "cliente": "Fernando García López",
+    "codigoPostal": "61304",
+    "destino": 1,
+    "peso": 24.18,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100068",
+    "cliente": "Andrea Ramírez Castro",
+    "codigoPostal": "26918",
+    "destino": 4,
+    "peso": 24.91,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100069",
+    "cliente": "Paola Castillo Rojas",
+    "codigoPostal": "51269",
+    "destino": 2,
+    "peso": 1.14,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100070",
+    "cliente": "Gabriel Luna Cárdenas",
+    "codigoPostal": "59375",
+    "destino": 4,
+    "peso": 1.87,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100071",
+    "cliente": "Andrés Rivera Navarro",
+    "codigoPostal": "88457",
+    "destino": 2,
+    "peso": 2.6,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100072",
+    "cliente": "Emilio Rojas Beltrán",
+    "codigoPostal": "15857",
+    "destino": 3,
+    "peso": 3.33,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100073",
+    "cliente": "Ximena García López",
+    "codigoPostal": "30680",
+    "destino": 1,
+    "peso": 4.06,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100074",
+    "cliente": "Jorge Sánchez Flores",
+    "codigoPostal": "87576",
+    "destino": 2,
+    "peso": 4.79,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100075",
+    "cliente": "Daniel Sánchez Flores",
+    "codigoPostal": "22155",
+    "destino": 2,
+    "peso": 5.52,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100076",
+    "cliente": "Gabriel López Ramírez",
+    "codigoPostal": "86489",
+    "destino": 4,
+    "peso": 6.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100077",
+    "cliente": "Regina Martínez Ruiz",
+    "codigoPostal": "67533",
+    "destino": 3,
+    "peso": 6.98,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100078",
+    "cliente": "Lucía Reyes Herrera",
+    "codigoPostal": "05104",
+    "destino": 1,
+    "peso": 7.71,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100079",
+    "cliente": "Sebastián Luna Cárdenas",
+    "codigoPostal": "10592",
+    "destino": 3,
+    "peso": 8.44,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100080",
+    "cliente": "Alejandro Martínez Ruiz",
+    "codigoPostal": "51628",
+    "destino": 4,
+    "peso": 9.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100081",
+    "cliente": "Alejandro López Ramírez",
+    "codigoPostal": "76671",
+    "destino": 4,
+    "peso": 9.9,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100082",
+    "cliente": "Eduardo García López",
+    "codigoPostal": "38199",
+    "destino": 2,
+    "peso": 10.63,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100083",
+    "cliente": "Andrés Flores Ortega",
+    "codigoPostal": "89483",
+    "destino": 2,
+    "peso": 11.36,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100084",
+    "cliente": "Sofía Navarro Silva",
+    "codigoPostal": "18977",
+    "destino": 4,
+    "peso": 12.09,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100085",
+    "cliente": "Diego Martínez Ruiz",
+    "codigoPostal": "68891",
+    "destino": 4,
+    "peso": 12.82,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100086",
+    "cliente": "Sebastián Fuentes Ibarra",
+    "codigoPostal": "22968",
+    "destino": 2,
+    "peso": 13.55,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100087",
+    "cliente": "Daniela González Torres",
+    "codigoPostal": "36909",
+    "destino": 2,
+    "peso": 14.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100088",
+    "cliente": "Gabriel Ramírez Castro",
+    "codigoPostal": "05504",
+    "destino": 2,
+    "peso": 15.01,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100089",
+    "cliente": "Jorge Morales Vega",
+    "codigoPostal": "06638",
+    "destino": 3,
+    "peso": 15.74,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100090",
+    "cliente": "Mateo Vega Fuentes",
+    "codigoPostal": "56256",
+    "destino": 3,
+    "peso": 16.47,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100091",
+    "cliente": "Alejandro Salazar Díaz",
+    "codigoPostal": "88395",
+    "destino": 2,
+    "peso": 17.2,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100092",
+    "cliente": "Regina Vega Fuentes",
+    "codigoPostal": "03034",
+    "destino": 2,
+    "peso": 17.93,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100093",
+    "cliente": "Carlos Ortega Luna",
+    "codigoPostal": "65436",
+    "destino": 2,
+    "peso": 18.66,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100094",
+    "cliente": "Camila Ortega Luna",
+    "codigoPostal": "83421",
+    "destino": 4,
+    "peso": 19.39,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100095",
+    "cliente": "Diego Aguilar Méndez",
+    "codigoPostal": "19458",
+    "destino": 1,
+    "peso": 20.12,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100096",
+    "cliente": "Regina Reyes Herrera",
+    "codigoPostal": "38676",
+    "destino": 3,
+    "peso": 20.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100097",
+    "cliente": "Andrés Aguilar Méndez",
+    "codigoPostal": "82003",
+    "destino": 3,
+    "peso": 21.58,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100098",
+    "cliente": "Renata Vega Fuentes",
+    "codigoPostal": "99124",
+    "destino": 4,
+    "peso": 22.31,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100099",
+    "cliente": "Javier Luna Cárdenas",
+    "codigoPostal": "48068",
+    "destino": 4,
+    "peso": 23.04,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100100",
+    "cliente": "Sebastián Silva Cabrera",
+    "codigoPostal": "26715",
+    "destino": 1,
+    "peso": 23.77,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100101",
+    "cliente": "Sofía López Ramírez",
+    "codigoPostal": "28895",
+    "destino": 4,
+    "peso": 24.5,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100102",
+    "cliente": "Diego Castillo Rojas",
+    "codigoPostal": "02243",
+    "destino": 4,
+    "peso": 0.73,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100103",
+    "cliente": "Renata Fuentes Ibarra",
+    "codigoPostal": "99840",
+    "destino": 2,
+    "peso": 1.46,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100104",
+    "cliente": "Sofía González Torres",
+    "codigoPostal": "71105",
+    "destino": 1,
+    "peso": 2.19,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100105",
+    "cliente": "Fernanda López Ramírez",
+    "codigoPostal": "24210",
+    "destino": 3,
+    "peso": 2.92,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100106",
+    "cliente": "Diego Mendoza Aguilar",
+    "codigoPostal": "35180",
+    "destino": 2,
+    "peso": 3.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100107",
+    "cliente": "Valentina García López",
+    "codigoPostal": "03982",
+    "destino": 1,
+    "peso": 4.38,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100108",
+    "cliente": "Alejandra Fuentes Ibarra",
+    "codigoPostal": "36434",
+    "destino": 4,
+    "peso": 5.11,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100109",
+    "cliente": "Emilio Martínez Ruiz",
+    "codigoPostal": "95848",
+    "destino": 4,
+    "peso": 5.84,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100110",
+    "cliente": "Carlos Sánchez Flores",
+    "codigoPostal": "87788",
+    "destino": 2,
+    "peso": 6.57,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100111",
+    "cliente": "Renata Morales Vega",
+    "codigoPostal": "22456",
+    "destino": 4,
+    "peso": 7.3,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100112",
+    "cliente": "Valentina Herrera León",
+    "codigoPostal": "91593",
+    "destino": 4,
+    "peso": 8.03,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100113",
+    "cliente": "Andrés Castillo Rojas",
+    "codigoPostal": "03347",
+    "destino": 1,
+    "peso": 8.76,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100114",
+    "cliente": "Daniela Sánchez Flores",
+    "codigoPostal": "28045",
+    "destino": 4,
+    "peso": 9.49,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100115",
+    "cliente": "Mateo Ramírez Castro",
+    "codigoPostal": "65033",
+    "destino": 4,
+    "peso": 10.22,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100116",
+    "cliente": "Daniel Luna Cárdenas",
+    "codigoPostal": "65745",
+    "destino": 3,
+    "peso": 10.95,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100117",
+    "cliente": "Alejandra Luna Cárdenas",
+    "codigoPostal": "27348",
+    "destino": 3,
+    "peso": 11.68,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100118",
+    "cliente": "Alejandro Vargas Campos",
+    "codigoPostal": "31656",
+    "destino": 2,
+    "peso": 12.41,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100119",
+    "cliente": "Camila Vega Fuentes",
+    "codigoPostal": "04241",
+    "destino": 4,
+    "peso": 13.14,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100120",
+    "cliente": "Isabella Vargas Campos",
+    "codigoPostal": "95297",
+    "destino": 3,
+    "peso": 13.87,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100121",
+    "cliente": "Diego Fuentes Ibarra",
+    "codigoPostal": "84276",
+    "destino": 4,
+    "peso": 14.6,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100122",
+    "cliente": "Isabella Reyes Herrera",
+    "codigoPostal": "12349",
+    "destino": 2,
+    "peso": 15.33,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100123",
+    "cliente": "Regina Navarro Silva",
+    "codigoPostal": "43004",
+    "destino": 1,
+    "peso": 16.06,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100124",
+    "cliente": "Alejandra Rojas Beltrán",
+    "codigoPostal": "80959",
+    "destino": 3,
+    "peso": 16.79,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100125",
+    "cliente": "Isabella Sánchez Flores",
+    "codigoPostal": "17293",
+    "destino": 2,
+    "peso": 17.52,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100126",
+    "cliente": "Eduardo Vargas Campos",
+    "codigoPostal": "52095",
+    "destino": 3,
+    "peso": 18.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100127",
+    "cliente": "Lucía Pineda Soto",
+    "codigoPostal": "72416",
+    "destino": 4,
+    "peso": 18.98,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100128",
+    "cliente": "Fernando Ortega Luna",
+    "codigoPostal": "80032",
+    "destino": 1,
+    "peso": 19.71,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100129",
+    "cliente": "Daniela Aguilar Méndez",
+    "codigoPostal": "89559",
+    "destino": 3,
+    "peso": 20.44,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100130",
+    "cliente": "Fernando Navarro Silva",
+    "codigoPostal": "56488",
+    "destino": 3,
+    "peso": 21.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100131",
+    "cliente": "Andrés Pineda Soto",
+    "codigoPostal": "82742",
+    "destino": 2,
+    "peso": 21.9,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100132",
+    "cliente": "Renata Aguilar Méndez",
+    "codigoPostal": "43771",
+    "destino": 2,
+    "peso": 22.63,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100133",
+    "cliente": "Carlos Salazar Díaz",
+    "codigoPostal": "60512",
+    "destino": 2,
+    "peso": 23.36,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100134",
+    "cliente": "Mariana González Torres",
+    "codigoPostal": "42077",
+    "destino": 3,
+    "peso": 24.09,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100135",
+    "cliente": "Andrea Aguilar Méndez",
+    "codigoPostal": "93772",
+    "destino": 1,
+    "peso": 24.82,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100136",
+    "cliente": "Emilio Sánchez Flores",
+    "codigoPostal": "76050",
+    "destino": 2,
+    "peso": 1.05,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100137",
+    "cliente": "Diego Fuentes Ibarra",
+    "codigoPostal": "13371",
+    "destino": 4,
+    "peso": 1.78,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100138",
+    "cliente": "Diego Ramírez Castro",
+    "codigoPostal": "77957",
+    "destino": 3,
+    "peso": 2.51,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100139",
+    "cliente": "Emilio Ortega Luna",
+    "codigoPostal": "20103",
+    "destino": 2,
+    "peso": 3.24,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100140",
+    "cliente": "Carlos Pérez Morales",
+    "codigoPostal": "35298",
+    "destino": 3,
+    "peso": 3.97,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100141",
+    "cliente": "Fernanda Torres Mendoza",
+    "codigoPostal": "84060",
+    "destino": 2,
+    "peso": 4.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100142",
+    "cliente": "Ricardo Vega Fuentes",
+    "codigoPostal": "94338",
+    "destino": 1,
+    "peso": 5.43,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100143",
+    "cliente": "Isabella López Ramírez",
+    "codigoPostal": "97916",
+    "destino": 4,
+    "peso": 6.16,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100144",
+    "cliente": "Carlos Ortega Luna",
+    "codigoPostal": "17946",
+    "destino": 4,
+    "peso": 6.89,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100145",
+    "cliente": "Renata Martínez Ruiz",
+    "codigoPostal": "10470",
+    "destino": 1,
+    "peso": 7.62,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100146",
+    "cliente": "Alejandra Sánchez Flores",
+    "codigoPostal": "24767",
+    "destino": 3,
+    "peso": 8.35,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100147",
+    "cliente": "Sebastián Campos Serrano",
+    "codigoPostal": "22836",
+    "destino": 3,
+    "peso": 9.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100148",
+    "cliente": "Daniel Campos Serrano",
+    "codigoPostal": "36501",
+    "destino": 2,
+    "peso": 9.81,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100149",
+    "cliente": "Ricardo Ortega Luna",
+    "codigoPostal": "92540",
+    "destino": 1,
+    "peso": 10.54,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100150",
+    "cliente": "Gabriel Vargas Campos",
+    "codigoPostal": "62555",
+    "destino": 4,
+    "peso": 11.27,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100151",
+    "cliente": "Isabella Torres Mendoza",
+    "codigoPostal": "35349",
+    "destino": 4,
+    "peso": 12.0,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100152",
+    "cliente": "Carlos Ortega Luna",
+    "codigoPostal": "74909",
+    "destino": 4,
+    "peso": 12.73,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100153",
+    "cliente": "Andrea Castillo Rojas",
+    "codigoPostal": "37589",
+    "destino": 4,
+    "peso": 13.46,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100154",
+    "cliente": "Emilio Cruz Salazar",
+    "codigoPostal": "52887",
+    "destino": 4,
+    "peso": 14.19,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100155",
+    "cliente": "Mariana Reyes Herrera",
+    "codigoPostal": "81387",
+    "destino": 4,
+    "peso": 14.92,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100156",
+    "cliente": "Fernando Vargas Campos",
+    "codigoPostal": "75561",
+    "destino": 3,
+    "peso": 15.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100157",
+    "cliente": "Alejandra Vargas Campos",
+    "codigoPostal": "92730",
+    "destino": 3,
+    "peso": 16.38,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100158",
+    "cliente": "Isabella Mendoza Aguilar",
+    "codigoPostal": "37603",
+    "destino": 3,
+    "peso": 17.11,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100159",
+    "cliente": "Valentina Castillo Rojas",
+    "codigoPostal": "70470",
+    "destino": 2,
+    "peso": 17.84,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100160",
+    "cliente": "Lucía Rivera Navarro",
+    "codigoPostal": "44111",
+    "destino": 3,
+    "peso": 18.57,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100161",
+    "cliente": "Renata Mendoza Aguilar",
+    "codigoPostal": "29482",
+    "destino": 1,
+    "peso": 19.3,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100162",
+    "cliente": "Emilio Ramírez Castro",
+    "codigoPostal": "36509",
+    "destino": 3,
+    "peso": 20.03,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100163",
+    "cliente": "Isabella Salazar Díaz",
+    "codigoPostal": "06744",
+    "destino": 2,
+    "peso": 20.76,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100164",
+    "cliente": "Regina Pineda Soto",
+    "codigoPostal": "64903",
+    "destino": 1,
+    "peso": 21.49,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100165",
+    "cliente": "Andrea Pineda Soto",
+    "codigoPostal": "19811",
+    "destino": 3,
+    "peso": 22.22,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100166",
+    "cliente": "Carlos Flores Ortega",
+    "codigoPostal": "37813",
+    "destino": 2,
+    "peso": 22.95,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100167",
+    "cliente": "Daniel Fuentes Ibarra",
+    "codigoPostal": "25219",
+    "destino": 4,
+    "peso": 23.68,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100168",
+    "cliente": "Fernando Aguilar Méndez",
+    "codigoPostal": "56883",
+    "destino": 4,
+    "peso": 24.41,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100169",
+    "cliente": "Ricardo González Torres",
+    "codigoPostal": "42040",
+    "destino": 4,
+    "peso": 0.64,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100170",
+    "cliente": "Paola Luna Cárdenas",
+    "codigoPostal": "95850",
+    "destino": 2,
+    "peso": 1.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100171",
+    "cliente": "Regina Martínez Ruiz",
+    "codigoPostal": "83058",
+    "destino": 2,
+    "peso": 2.1,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100172",
+    "cliente": "Natalia Herrera León",
+    "codigoPostal": "07962",
+    "destino": 4,
+    "peso": 2.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100173",
+    "cliente": "Alejandra Aguilar Méndez",
+    "codigoPostal": "09191",
+    "destino": 2,
+    "peso": 3.56,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100174",
+    "cliente": "Jorge Reyes Herrera",
+    "codigoPostal": "42572",
+    "destino": 1,
+    "peso": 4.29,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100175",
+    "cliente": "Paola Martínez Ruiz",
+    "codigoPostal": "06030",
+    "destino": 4,
+    "peso": 5.02,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100176",
+    "cliente": "Ricardo Pérez Morales",
+    "codigoPostal": "89683",
+    "destino": 2,
+    "peso": 5.75,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100177",
+    "cliente": "Mariana Mendoza Aguilar",
+    "codigoPostal": "66412",
+    "destino": 2,
+    "peso": 6.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100178",
+    "cliente": "Ximena Aguilar Méndez",
+    "codigoPostal": "06667",
+    "destino": 2,
+    "peso": 7.21,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100179",
+    "cliente": "Paola Torres Mendoza",
+    "codigoPostal": "51841",
+    "destino": 3,
+    "peso": 7.94,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100180",
+    "cliente": "Daniela Ortega Luna",
+    "codigoPostal": "34228",
+    "destino": 4,
+    "peso": 8.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100181",
+    "cliente": "Andrea González Torres",
+    "codigoPostal": "17184",
+    "destino": 4,
+    "peso": 9.4,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100182",
+    "cliente": "Daniela Morales Vega",
+    "codigoPostal": "76467",
+    "destino": 4,
+    "peso": 10.13,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100183",
+    "cliente": "Gabriel Morales Vega",
+    "codigoPostal": "71772",
+    "destino": 1,
+    "peso": 10.86,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100184",
+    "cliente": "Andrés Morales Vega",
+    "codigoPostal": "31436",
+    "destino": 3,
+    "peso": 11.59,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100185",
+    "cliente": "Jorge Ortega Luna",
+    "codigoPostal": "64742",
+    "destino": 3,
+    "peso": 12.32,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100186",
+    "cliente": "Andrés Silva Cabrera",
+    "codigoPostal": "41693",
+    "destino": 3,
+    "peso": 13.05,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100187",
+    "cliente": "Renata Gutiérrez Pineda",
+    "codigoPostal": "56484",
+    "destino": 2,
+    "peso": 13.78,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100188",
+    "cliente": "Daniela López Ramírez",
+    "codigoPostal": "74104",
+    "destino": 4,
+    "peso": 14.51,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100189",
+    "cliente": "Daniela López Ramírez",
+    "codigoPostal": "26257",
+    "destino": 3,
+    "peso": 15.24,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100190",
+    "cliente": "Mateo Ortega Luna",
+    "codigoPostal": "25044",
+    "destino": 2,
+    "peso": 15.97,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100191",
+    "cliente": "Mateo Pineda Soto",
+    "codigoPostal": "42915",
+    "destino": 1,
+    "peso": 16.7,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100192",
+    "cliente": "Natalia Ramírez Castro",
+    "codigoPostal": "85580",
+    "destino": 4,
+    "peso": 17.43,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100193",
+    "cliente": "Valentina Flores Ortega",
+    "codigoPostal": "15930",
+    "destino": 4,
+    "peso": 18.16,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100194",
+    "cliente": "Daniela Martínez Ruiz",
+    "codigoPostal": "58402",
+    "destino": 4,
+    "peso": 18.89,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100195",
+    "cliente": "Fernando Campos Serrano",
+    "codigoPostal": "37269",
+    "destino": 3,
+    "peso": 19.62,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100196",
+    "cliente": "Carlos Reyes Herrera",
+    "codigoPostal": "74788",
+    "destino": 1,
+    "peso": 20.35,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100197",
+    "cliente": "Sebastián Salazar Díaz",
+    "codigoPostal": "38121",
+    "destino": 3,
+    "peso": 21.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100198",
+    "cliente": "Diego González Torres",
+    "codigoPostal": "21345",
+    "destino": 3,
+    "peso": 21.81,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100199",
+    "cliente": "Sebastián Martínez Ruiz",
+    "codigoPostal": "24094",
+    "destino": 3,
+    "peso": 22.54,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100200",
+    "cliente": "Jorge Fuentes Ibarra",
+    "codigoPostal": "56588",
+    "destino": 3,
+    "peso": 23.27,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100201",
+    "cliente": "Sofía Reyes Herrera",
+    "codigoPostal": "83174",
+    "destino": 2,
+    "peso": 24.0,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100202",
+    "cliente": "Diego Salazar Díaz",
+    "codigoPostal": "44183",
+    "destino": 1,
+    "peso": 24.73,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100203",
+    "cliente": "Regina Campos Serrano",
+    "codigoPostal": "76969",
+    "destino": 4,
+    "peso": 0.96,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100204",
+    "cliente": "Sebastián Salazar Díaz",
+    "codigoPostal": "82125",
+    "destino": 1,
+    "peso": 1.69,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100205",
+    "cliente": "Isabella López Ramírez",
+    "codigoPostal": "59544",
+    "destino": 2,
+    "peso": 2.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100206",
+    "cliente": "Ricardo Pérez Morales",
+    "codigoPostal": "96499",
+    "destino": 4,
+    "peso": 3.15,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100207",
+    "cliente": "Lucía Gutiérrez Pineda",
+    "codigoPostal": "83573",
+    "destino": 2,
+    "peso": 3.88,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100208",
+    "cliente": "Ricardo Vargas Campos",
+    "codigoPostal": "48997",
+    "destino": 3,
+    "peso": 4.61,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100209",
+    "cliente": "Alejandro Rojas Beltrán",
+    "codigoPostal": "81252",
+    "destino": 4,
+    "peso": 5.34,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100210",
+    "cliente": "Andrea Navarro Silva",
+    "codigoPostal": "53275",
+    "destino": 4,
+    "peso": 6.07,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100211",
+    "cliente": "Ximena Pineda Soto",
+    "codigoPostal": "01832",
+    "destino": 2,
+    "peso": 6.8,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100212",
+    "cliente": "Alejandro García López",
+    "codigoPostal": "01869",
+    "destino": 2,
+    "peso": 7.53,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100213",
+    "cliente": "Camila Morales Vega",
+    "codigoPostal": "69687",
+    "destino": 1,
+    "peso": 8.26,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100214",
+    "cliente": "Gabriel Gutiérrez Pineda",
+    "codigoPostal": "85814",
+    "destino": 2,
+    "peso": 8.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100215",
+    "cliente": "Mateo Fuentes Ibarra",
+    "codigoPostal": "62251",
+    "destino": 1,
+    "peso": 9.72,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100216",
+    "cliente": "Mariana Hernández Cruz",
+    "codigoPostal": "64290",
+    "destino": 3,
+    "peso": 10.45,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100217",
+    "cliente": "Paola Aguilar Méndez",
+    "codigoPostal": "09174",
+    "destino": 3,
+    "peso": 11.18,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100218",
+    "cliente": "Diego Cruz Salazar",
+    "codigoPostal": "35785",
+    "destino": 3,
+    "peso": 11.91,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100219",
+    "cliente": "Fernanda Salazar Díaz",
+    "codigoPostal": "01437",
+    "destino": 2,
+    "peso": 12.64,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100220",
+    "cliente": "Sofía Ramírez Castro",
+    "codigoPostal": "06310",
+    "destino": 2,
+    "peso": 13.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100221",
+    "cliente": "Andrea Cruz Salazar",
+    "codigoPostal": "86610",
+    "destino": 1,
+    "peso": 14.1,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100222",
+    "cliente": "Diego Mendoza Aguilar",
+    "codigoPostal": "03429",
+    "destino": 3,
+    "peso": 14.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100223",
+    "cliente": "Valentina Flores Ortega",
+    "codigoPostal": "97688",
+    "destino": 3,
+    "peso": 15.56,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100224",
+    "cliente": "Valentina Gutiérrez Pineda",
+    "codigoPostal": "87723",
+    "destino": 1,
+    "peso": 16.29,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100225",
+    "cliente": "Sebastián Martínez Ruiz",
+    "codigoPostal": "45899",
+    "destino": 3,
+    "peso": 17.02,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100226",
+    "cliente": "Natalia González Torres",
+    "codigoPostal": "59804",
+    "destino": 2,
+    "peso": 17.75,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100227",
+    "cliente": "Ricardo López Ramírez",
+    "codigoPostal": "26922",
+    "destino": 4,
+    "peso": 18.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100228",
+    "cliente": "Alejandro Ramírez Castro",
+    "codigoPostal": "12133",
+    "destino": 2,
+    "peso": 19.21,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100229",
+    "cliente": "Ricardo Ortega Luna",
+    "codigoPostal": "45319",
+    "destino": 3,
+    "peso": 19.94,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100230",
+    "cliente": "Daniel Rojas Beltrán",
+    "codigoPostal": "37008",
+    "destino": 2,
+    "peso": 20.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100231",
+    "cliente": "Andrés Vargas Campos",
+    "codigoPostal": "74112",
+    "destino": 2,
+    "peso": 21.4,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100232",
+    "cliente": "Andrés Gutiérrez Pineda",
+    "codigoPostal": "70418",
+    "destino": 2,
+    "peso": 22.13,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100233",
+    "cliente": "Gabriel Salazar Díaz",
+    "codigoPostal": "58670",
+    "destino": 4,
+    "peso": 22.86,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100234",
+    "cliente": "Andrés Vargas Campos",
+    "codigoPostal": "28222",
+    "destino": 2,
+    "peso": 23.59,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100235",
+    "cliente": "Mateo Flores Ortega",
+    "codigoPostal": "26248",
+    "destino": 1,
+    "peso": 24.32,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100236",
+    "cliente": "Alejandra Silva Cabrera",
+    "codigoPostal": "49525",
+    "destino": 2,
+    "peso": 0.55,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100237",
+    "cliente": "Andrés Martínez Ruiz",
+    "codigoPostal": "79422",
+    "destino": 3,
+    "peso": 1.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100238",
+    "cliente": "Andrea Aguilar Méndez",
+    "codigoPostal": "86136",
+    "destino": 1,
+    "peso": 2.01,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100239",
+    "cliente": "Mariana González Torres",
+    "codigoPostal": "70872",
+    "destino": 3,
+    "peso": 2.74,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100240",
+    "cliente": "Gabriel Herrera León",
+    "codigoPostal": "35117",
+    "destino": 1,
+    "peso": 3.47,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100241",
+    "cliente": "Andrea Reyes Herrera",
+    "codigoPostal": "95390",
+    "destino": 2,
+    "peso": 4.2,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100242",
+    "cliente": "Isabella Campos Serrano",
+    "codigoPostal": "13286",
+    "destino": 3,
+    "peso": 4.93,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100243",
+    "cliente": "Miguel Martínez Ruiz",
+    "codigoPostal": "78167",
+    "destino": 4,
+    "peso": 5.66,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100244",
+    "cliente": "Andrea Sánchez Flores",
+    "codigoPostal": "30838",
+    "destino": 4,
+    "peso": 6.39,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100245",
+    "cliente": "Mariana Morales Vega",
+    "codigoPostal": "22470",
+    "destino": 2,
+    "peso": 7.12,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100246",
+    "cliente": "Alejandro Castillo Rojas",
+    "codigoPostal": "18581",
+    "destino": 3,
+    "peso": 7.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100247",
+    "cliente": "Camila López Ramírez",
+    "codigoPostal": "82579",
+    "destino": 1,
+    "peso": 8.58,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100248",
+    "cliente": "Alejandra Pineda Soto",
+    "codigoPostal": "70861",
+    "destino": 3,
+    "peso": 9.31,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100249",
+    "cliente": "Miguel González Torres",
+    "codigoPostal": "58237",
+    "destino": 1,
+    "peso": 10.04,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100250",
+    "cliente": "Diego Rivera Navarro",
+    "codigoPostal": "47062",
+    "destino": 1,
+    "peso": 10.77,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100251",
+    "cliente": "Isabella Vargas Campos",
+    "codigoPostal": "73052",
+    "destino": 4,
+    "peso": 11.5,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100252",
+    "cliente": "Diego Vega Fuentes",
+    "codigoPostal": "97669",
+    "destino": 3,
+    "peso": 12.23,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100253",
+    "cliente": "Fernando Gutiérrez Pineda",
+    "codigoPostal": "82259",
+    "destino": 1,
+    "peso": 12.96,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100254",
+    "cliente": "Regina Navarro Silva",
+    "codigoPostal": "33485",
+    "destino": 2,
+    "peso": 13.69,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100255",
+    "cliente": "Andrés Campos Serrano",
+    "codigoPostal": "36498",
+    "destino": 3,
+    "peso": 14.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100256",
+    "cliente": "Camila Navarro Silva",
+    "codigoPostal": "96247",
+    "destino": 2,
+    "peso": 15.15,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100257",
+    "cliente": "Daniel Aguilar Méndez",
+    "codigoPostal": "70287",
+    "destino": 1,
+    "peso": 15.88,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100258",
+    "cliente": "Miguel Cruz Salazar",
+    "codigoPostal": "66311",
+    "destino": 4,
+    "peso": 16.61,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100259",
+    "cliente": "Valentina García López",
+    "codigoPostal": "72046",
+    "destino": 3,
+    "peso": 17.34,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100260",
+    "cliente": "Gabriel Aguilar Méndez",
+    "codigoPostal": "05180",
+    "destino": 4,
+    "peso": 18.07,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100261",
+    "cliente": "Alejandra Navarro Silva",
+    "codigoPostal": "47658",
+    "destino": 4,
+    "peso": 18.8,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100262",
+    "cliente": "Andrea Vargas Campos",
+    "codigoPostal": "77163",
+    "destino": 1,
+    "peso": 19.53,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100263",
+    "cliente": "Daniel Campos Serrano",
+    "codigoPostal": "33152",
+    "destino": 4,
+    "peso": 20.26,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100264",
+    "cliente": "Mateo Salazar Díaz",
+    "codigoPostal": "60869",
+    "destino": 3,
+    "peso": 20.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100265",
+    "cliente": "Fernando Vargas Campos",
+    "codigoPostal": "39609",
+    "destino": 2,
+    "peso": 21.72,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100266",
+    "cliente": "Andrea Hernández Cruz",
+    "codigoPostal": "99855",
+    "destino": 3,
+    "peso": 22.45,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100267",
+    "cliente": "Isabella Ortega Luna",
+    "codigoPostal": "40876",
+    "destino": 3,
+    "peso": 23.18,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100268",
+    "cliente": "Ximena Campos Serrano",
+    "codigoPostal": "05897",
+    "destino": 3,
+    "peso": 23.91,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100269",
+    "cliente": "Andrés Campos Serrano",
+    "codigoPostal": "20223",
+    "destino": 2,
+    "peso": 24.64,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100270",
+    "cliente": "Daniela Hernández Cruz",
+    "codigoPostal": "64357",
+    "destino": 1,
+    "peso": 0.87,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100271",
+    "cliente": "Jorge Navarro Silva",
+    "codigoPostal": "46846",
+    "destino": 3,
+    "peso": 1.6,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100272",
+    "cliente": "Paola Morales Vega",
+    "codigoPostal": "97933",
+    "destino": 4,
+    "peso": 2.33,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100273",
+    "cliente": "Andrea García López",
+    "codigoPostal": "39719",
+    "destino": 4,
+    "peso": 3.06,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100274",
+    "cliente": "Mateo Pérez Morales",
+    "codigoPostal": "62349",
+    "destino": 3,
+    "peso": 3.79,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100275",
+    "cliente": "Diego Silva Cabrera",
+    "codigoPostal": "60051",
+    "destino": 3,
+    "peso": 4.52,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100276",
+    "cliente": "Ricardo Vargas Campos",
+    "codigoPostal": "76945",
+    "destino": 1,
+    "peso": 5.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100277",
+    "cliente": "Fernanda Salazar Díaz",
+    "codigoPostal": "54059",
+    "destino": 2,
+    "peso": 5.98,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100278",
+    "cliente": "Gabriel Rojas Beltrán",
+    "codigoPostal": "09021",
+    "destino": 1,
+    "peso": 6.71,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100279",
+    "cliente": "Renata Martínez Ruiz",
+    "codigoPostal": "06909",
+    "destino": 3,
+    "peso": 7.44,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100280",
+    "cliente": "Valentina Aguilar Méndez",
+    "codigoPostal": "70268",
+    "destino": 2,
+    "peso": 8.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100281",
+    "cliente": "Diego Vargas Campos",
+    "codigoPostal": "09082",
+    "destino": 1,
+    "peso": 8.9,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100282",
+    "cliente": "Emilio Flores Ortega",
+    "codigoPostal": "60953",
+    "destino": 3,
+    "peso": 9.63,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100283",
+    "cliente": "Carlos García López",
+    "codigoPostal": "23287",
+    "destino": 3,
+    "peso": 10.36,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100284",
+    "cliente": "Fernanda Hernández Cruz",
+    "codigoPostal": "96562",
+    "destino": 2,
+    "peso": 11.09,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100285",
+    "cliente": "Diego Salazar Díaz",
+    "codigoPostal": "42800",
+    "destino": 1,
+    "peso": 11.82,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100286",
+    "cliente": "Javier Sánchez Flores",
+    "codigoPostal": "28639",
+    "destino": 2,
+    "peso": 12.55,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100287",
+    "cliente": "Emilio Luna Cárdenas",
+    "codigoPostal": "24663",
+    "destino": 3,
+    "peso": 13.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100288",
+    "cliente": "Valentina Herrera León",
+    "codigoPostal": "28199",
+    "destino": 3,
+    "peso": 14.01,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100289",
+    "cliente": "Ximena Silva Cabrera",
+    "codigoPostal": "58551",
+    "destino": 3,
+    "peso": 14.74,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100290",
+    "cliente": "Renata Ortega Luna",
+    "codigoPostal": "75497",
+    "destino": 1,
+    "peso": 15.47,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100291",
+    "cliente": "Gabriel Vega Fuentes",
+    "codigoPostal": "57943",
+    "destino": 1,
+    "peso": 16.2,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100292",
+    "cliente": "Daniela Pineda Soto",
+    "codigoPostal": "48224",
+    "destino": 3,
+    "peso": 16.93,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100293",
+    "cliente": "Eduardo Pineda Soto",
+    "codigoPostal": "86832",
+    "destino": 4,
+    "peso": 17.66,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100294",
+    "cliente": "Emilio Herrera León",
+    "codigoPostal": "08566",
+    "destino": 2,
+    "peso": 18.39,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100295",
+    "cliente": "Daniel Cruz Salazar",
+    "codigoPostal": "17318",
+    "destino": 4,
+    "peso": 19.12,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100296",
+    "cliente": "Javier Herrera León",
+    "codigoPostal": "11325",
+    "destino": 4,
+    "peso": 19.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100297",
+    "cliente": "Eduardo Sánchez Flores",
+    "codigoPostal": "30037",
+    "destino": 2,
+    "peso": 20.58,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100298",
+    "cliente": "Lucía Flores Ortega",
+    "codigoPostal": "26810",
+    "destino": 2,
+    "peso": 21.31,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100299",
+    "cliente": "Ricardo Hernández Cruz",
+    "codigoPostal": "80526",
+    "destino": 2,
+    "peso": 22.04,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100300",
+    "cliente": "Mateo Torres Mendoza",
+    "codigoPostal": "25712",
+    "destino": 2,
+    "peso": 22.77,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100301",
+    "cliente": "Mateo Campos Serrano",
+    "codigoPostal": "12393",
+    "destino": 4,
+    "peso": 23.5,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100302",
+    "cliente": "Javier Aguilar Méndez",
+    "codigoPostal": "62862",
+    "destino": 3,
+    "peso": 24.23,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100303",
+    "cliente": "Alejandra Vargas Campos",
+    "codigoPostal": "44412",
+    "destino": 1,
+    "peso": 24.96,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100304",
+    "cliente": "Diego Ramírez Castro",
+    "codigoPostal": "19618",
+    "destino": 1,
+    "peso": 1.19,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100305",
+    "cliente": "Alejandro Sánchez Flores",
+    "codigoPostal": "75719",
+    "destino": 2,
+    "peso": 1.92,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100306",
+    "cliente": "Javier Ramírez Castro",
+    "codigoPostal": "34794",
+    "destino": 1,
+    "peso": 2.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100307",
+    "cliente": "Mateo Cruz Salazar",
+    "codigoPostal": "21558",
+    "destino": 3,
+    "peso": 3.38,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100308",
+    "cliente": "Emilio Silva Cabrera",
+    "codigoPostal": "44064",
+    "destino": 4,
+    "peso": 4.11,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100309",
+    "cliente": "Alejandra López Ramírez",
+    "codigoPostal": "11003",
+    "destino": 2,
+    "peso": 4.84,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100310",
+    "cliente": "Miguel Salazar Díaz",
+    "codigoPostal": "83820",
+    "destino": 4,
+    "peso": 5.57,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100311",
+    "cliente": "Daniela Morales Vega",
+    "codigoPostal": "19113",
+    "destino": 2,
+    "peso": 6.3,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100312",
+    "cliente": "Alejandra Pérez Morales",
+    "codigoPostal": "88120",
+    "destino": 4,
+    "peso": 7.03,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100313",
+    "cliente": "Fernanda Campos Serrano",
+    "codigoPostal": "65815",
+    "destino": 2,
+    "peso": 7.76,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100314",
+    "cliente": "Natalia Salazar Díaz",
+    "codigoPostal": "25766",
+    "destino": 3,
+    "peso": 8.49,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100315",
+    "cliente": "Isabella Herrera León",
+    "codigoPostal": "22080",
+    "destino": 2,
+    "peso": 9.22,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100316",
+    "cliente": "Sofía Sánchez Flores",
+    "codigoPostal": "66685",
+    "destino": 2,
+    "peso": 9.95,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100317",
+    "cliente": "Valentina Luna Cárdenas",
+    "codigoPostal": "68972",
+    "destino": 3,
+    "peso": 10.68,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100318",
+    "cliente": "Fernando González Torres",
+    "codigoPostal": "17563",
+    "destino": 2,
+    "peso": 11.41,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100319",
+    "cliente": "Camila Ramírez Castro",
+    "codigoPostal": "50644",
+    "destino": 2,
+    "peso": 12.14,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100320",
+    "cliente": "Lucía Ramírez Castro",
+    "codigoPostal": "13542",
+    "destino": 2,
+    "peso": 12.87,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100321",
+    "cliente": "Mariana Navarro Silva",
+    "codigoPostal": "43226",
+    "destino": 1,
+    "peso": 13.6,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100322",
+    "cliente": "Camila Reyes Herrera",
+    "codigoPostal": "49556",
+    "destino": 3,
+    "peso": 14.33,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100323",
+    "cliente": "Andrés Flores Ortega",
+    "codigoPostal": "18279",
+    "destino": 4,
+    "peso": 15.06,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100324",
+    "cliente": "Mateo Rivera Navarro",
+    "codigoPostal": "75045",
+    "destino": 4,
+    "peso": 15.79,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100325",
+    "cliente": "Andrea Gutiérrez Pineda",
+    "codigoPostal": "60334",
+    "destino": 2,
+    "peso": 16.52,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100326",
+    "cliente": "Emilio Mendoza Aguilar",
+    "codigoPostal": "18637",
+    "destino": 2,
+    "peso": 17.25,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100327",
+    "cliente": "Carlos López Ramírez",
+    "codigoPostal": "46966",
+    "destino": 3,
+    "peso": 17.98,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100328",
+    "cliente": "Mariana Gutiérrez Pineda",
+    "codigoPostal": "76483",
+    "destino": 1,
+    "peso": 18.71,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100329",
+    "cliente": "Lucía Cruz Salazar",
+    "codigoPostal": "73941",
+    "destino": 4,
+    "peso": 19.44,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100330",
+    "cliente": "Fernando Castillo Rojas",
+    "codigoPostal": "46091",
+    "destino": 3,
+    "peso": 20.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100331",
+    "cliente": "Valentina Luna Cárdenas",
+    "codigoPostal": "29166",
+    "destino": 2,
+    "peso": 20.9,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100332",
+    "cliente": "Eduardo Luna Cárdenas",
+    "codigoPostal": "26108",
+    "destino": 2,
+    "peso": 21.63,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100333",
+    "cliente": "Mariana Rivera Navarro",
+    "codigoPostal": "41716",
+    "destino": 1,
+    "peso": 22.36,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100334",
+    "cliente": "Renata Silva Cabrera",
+    "codigoPostal": "11901",
+    "destino": 3,
+    "peso": 23.09,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100335",
+    "cliente": "Fernando Pineda Soto",
+    "codigoPostal": "70895",
+    "destino": 4,
+    "peso": 23.82,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100336",
+    "cliente": "Andrés López Ramírez",
+    "codigoPostal": "44658",
+    "destino": 3,
+    "peso": 24.55,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100337",
+    "cliente": "Ricardo Torres Mendoza",
+    "codigoPostal": "94052",
+    "destino": 2,
+    "peso": 0.78,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100338",
+    "cliente": "Miguel Reyes Herrera",
+    "codigoPostal": "38673",
+    "destino": 3,
+    "peso": 1.51,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100339",
+    "cliente": "Ximena Silva Cabrera",
+    "codigoPostal": "42309",
+    "destino": 2,
+    "peso": 2.24,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100340",
+    "cliente": "Paola Campos Serrano",
+    "codigoPostal": "66090",
+    "destino": 1,
+    "peso": 2.97,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100341",
+    "cliente": "Gabriel González Torres",
+    "codigoPostal": "54295",
+    "destino": 3,
+    "peso": 3.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100342",
+    "cliente": "Alejandra Fuentes Ibarra",
+    "codigoPostal": "62090",
+    "destino": 1,
+    "peso": 4.43,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100343",
+    "cliente": "Jorge Cruz Salazar",
+    "codigoPostal": "68235",
+    "destino": 2,
+    "peso": 5.16,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100344",
+    "cliente": "Fernando Aguilar Méndez",
+    "codigoPostal": "92404",
+    "destino": 1,
+    "peso": 5.89,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100345",
+    "cliente": "Ricardo Ramírez Castro",
+    "codigoPostal": "65337",
+    "destino": 3,
+    "peso": 6.62,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100346",
+    "cliente": "Fernando Vega Fuentes",
+    "codigoPostal": "82424",
+    "destino": 1,
+    "peso": 7.35,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100347",
+    "cliente": "Carlos Aguilar Méndez",
+    "codigoPostal": "98139",
+    "destino": 2,
+    "peso": 8.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100348",
+    "cliente": "Mariana Torres Mendoza",
+    "codigoPostal": "66918",
+    "destino": 2,
+    "peso": 8.81,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100349",
+    "cliente": "Mateo López Ramírez",
+    "codigoPostal": "75442",
+    "destino": 3,
+    "peso": 9.54,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100350",
+    "cliente": "Regina Gutiérrez Pineda",
+    "codigoPostal": "30999",
+    "destino": 1,
+    "peso": 10.27,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100351",
+    "cliente": "Daniela Silva Cabrera",
+    "codigoPostal": "77835",
+    "destino": 2,
+    "peso": 11.0,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100352",
+    "cliente": "Daniel Vargas Campos",
+    "codigoPostal": "87521",
+    "destino": 3,
+    "peso": 11.73,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100353",
+    "cliente": "Daniel Pineda Soto",
+    "codigoPostal": "89592",
+    "destino": 1,
+    "peso": 12.46,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100354",
+    "cliente": "Andrés Ramírez Castro",
+    "codigoPostal": "84832",
+    "destino": 1,
+    "peso": 13.19,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100355",
+    "cliente": "Diego Salazar Díaz",
+    "codigoPostal": "57254",
+    "destino": 3,
+    "peso": 13.92,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100356",
+    "cliente": "Renata Gutiérrez Pineda",
+    "codigoPostal": "93284",
+    "destino": 4,
+    "peso": 14.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100357",
+    "cliente": "Valentina Luna Cárdenas",
+    "codigoPostal": "03855",
+    "destino": 1,
+    "peso": 15.38,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100358",
+    "cliente": "Javier Silva Cabrera",
+    "codigoPostal": "79729",
+    "destino": 4,
+    "peso": 16.11,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100359",
+    "cliente": "Carlos Pineda Soto",
+    "codigoPostal": "10347",
+    "destino": 3,
+    "peso": 16.84,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100360",
+    "cliente": "Daniela Pineda Soto",
+    "codigoPostal": "93369",
+    "destino": 2,
+    "peso": 17.57,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100361",
+    "cliente": "Daniel Flores Ortega",
+    "codigoPostal": "31299",
+    "destino": 4,
+    "peso": 18.3,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100362",
+    "cliente": "Mariana Reyes Herrera",
+    "codigoPostal": "01200",
+    "destino": 2,
+    "peso": 19.03,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100363",
+    "cliente": "Camila López Ramírez",
+    "codigoPostal": "47108",
+    "destino": 4,
+    "peso": 19.76,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100364",
+    "cliente": "Diego Rojas Beltrán",
+    "codigoPostal": "55255",
+    "destino": 2,
+    "peso": 20.49,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100365",
+    "cliente": "Camila Ramírez Castro",
+    "codigoPostal": "92725",
+    "destino": 4,
+    "peso": 21.22,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100366",
+    "cliente": "Javier López Ramírez",
+    "codigoPostal": "59522",
+    "destino": 4,
+    "peso": 21.95,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100367",
+    "cliente": "Alejandro Rojas Beltrán",
+    "codigoPostal": "91736",
+    "destino": 3,
+    "peso": 22.68,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100368",
+    "cliente": "Alejandro Fuentes Ibarra",
+    "codigoPostal": "05151",
+    "destino": 4,
+    "peso": 23.41,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100369",
+    "cliente": "Isabella Aguilar Méndez",
+    "codigoPostal": "63049",
+    "destino": 1,
+    "peso": 24.14,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100370",
+    "cliente": "Andrea García López",
+    "codigoPostal": "09000",
+    "destino": 1,
+    "peso": 24.87,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100371",
+    "cliente": "Miguel Gutiérrez Pineda",
+    "codigoPostal": "58716",
+    "destino": 2,
+    "peso": 1.1,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100372",
+    "cliente": "Regina García López",
+    "codigoPostal": "66173",
+    "destino": 3,
+    "peso": 1.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100373",
+    "cliente": "Valentina Sánchez Flores",
+    "codigoPostal": "85615",
+    "destino": 1,
+    "peso": 2.56,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100374",
+    "cliente": "Diego Mendoza Aguilar",
+    "codigoPostal": "37573",
+    "destino": 2,
+    "peso": 3.29,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100375",
+    "cliente": "Ximena Ramírez Castro",
+    "codigoPostal": "49469",
+    "destino": 3,
+    "peso": 4.02,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100376",
+    "cliente": "Eduardo Martínez Ruiz",
+    "codigoPostal": "37470",
+    "destino": 2,
+    "peso": 4.75,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100377",
+    "cliente": "Valentina Gutiérrez Pineda",
+    "codigoPostal": "50879",
+    "destino": 4,
+    "peso": 5.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100378",
+    "cliente": "Andrés Campos Serrano",
+    "codigoPostal": "40111",
+    "destino": 4,
+    "peso": 6.21,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100379",
+    "cliente": "Ricardo Pérez Morales",
+    "codigoPostal": "39167",
+    "destino": 1,
+    "peso": 6.94,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100380",
+    "cliente": "Lucía Gutiérrez Pineda",
+    "codigoPostal": "02508",
+    "destino": 3,
+    "peso": 7.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100381",
+    "cliente": "Mariana Fuentes Ibarra",
+    "codigoPostal": "69658",
+    "destino": 1,
+    "peso": 8.4,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100382",
+    "cliente": "Fernanda Morales Vega",
+    "codigoPostal": "35799",
+    "destino": 2,
+    "peso": 9.13,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100383",
+    "cliente": "Fernanda Hernández Cruz",
+    "codigoPostal": "27529",
+    "destino": 2,
+    "peso": 9.86,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100384",
+    "cliente": "Eduardo Sánchez Flores",
+    "codigoPostal": "58740",
+    "destino": 1,
+    "peso": 10.59,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100385",
+    "cliente": "Regina Mendoza Aguilar",
+    "codigoPostal": "76789",
+    "destino": 1,
+    "peso": 11.32,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100386",
+    "cliente": "Isabella Ortega Luna",
+    "codigoPostal": "43743",
+    "destino": 3,
+    "peso": 12.05,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100387",
+    "cliente": "Natalia Martínez Ruiz",
+    "codigoPostal": "43175",
+    "destino": 3,
+    "peso": 12.78,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100388",
+    "cliente": "Renata López Ramírez",
+    "codigoPostal": "24230",
+    "destino": 3,
+    "peso": 13.51,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100389",
+    "cliente": "Valentina Pérez Morales",
+    "codigoPostal": "28623",
+    "destino": 1,
+    "peso": 14.24,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100390",
+    "cliente": "Lucía Rojas Beltrán",
+    "codigoPostal": "09511",
+    "destino": 3,
+    "peso": 14.97,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100391",
+    "cliente": "Carlos García López",
+    "codigoPostal": "86932",
+    "destino": 4,
+    "peso": 15.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100392",
+    "cliente": "Javier Campos Serrano",
+    "codigoPostal": "40124",
+    "destino": 2,
+    "peso": 16.43,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100393",
+    "cliente": "Isabella Gutiérrez Pineda",
+    "codigoPostal": "87843",
+    "destino": 4,
+    "peso": 17.16,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100394",
+    "cliente": "Camila Sánchez Flores",
+    "codigoPostal": "31781",
+    "destino": 3,
+    "peso": 17.89,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100395",
+    "cliente": "Sebastián Aguilar Méndez",
+    "codigoPostal": "73623",
+    "destino": 2,
+    "peso": 18.62,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100396",
+    "cliente": "Regina Flores Ortega",
+    "codigoPostal": "57951",
+    "destino": 4,
+    "peso": 19.35,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100397",
+    "cliente": "Natalia Rojas Beltrán",
+    "codigoPostal": "94800",
+    "destino": 3,
+    "peso": 20.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100398",
+    "cliente": "Andrés Mendoza Aguilar",
+    "codigoPostal": "47493",
+    "destino": 1,
+    "peso": 20.81,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100399",
+    "cliente": "Andrea Aguilar Méndez",
+    "codigoPostal": "82843",
+    "destino": 1,
+    "peso": 21.54,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100400",
+    "cliente": "Mateo Fuentes Ibarra",
+    "codigoPostal": "39851",
+    "destino": 2,
+    "peso": 22.27,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100401",
+    "cliente": "Natalia Cruz Salazar",
+    "codigoPostal": "37265",
+    "destino": 2,
+    "peso": 23.0,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100402",
+    "cliente": "Paola Vega Fuentes",
+    "codigoPostal": "08477",
+    "destino": 3,
+    "peso": 23.73,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100403",
+    "cliente": "Eduardo López Ramírez",
+    "codigoPostal": "24410",
+    "destino": 2,
+    "peso": 24.46,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100404",
+    "cliente": "Diego Silva Cabrera",
+    "codigoPostal": "32188",
+    "destino": 3,
+    "peso": 0.69,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100405",
+    "cliente": "Regina Salazar Díaz",
+    "codigoPostal": "68547",
+    "destino": 2,
+    "peso": 1.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100406",
+    "cliente": "Ricardo Mendoza Aguilar",
+    "codigoPostal": "32906",
+    "destino": 4,
+    "peso": 2.15,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100407",
+    "cliente": "Ricardo Castillo Rojas",
+    "codigoPostal": "86062",
+    "destino": 2,
+    "peso": 2.88,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100408",
+    "cliente": "Gabriel Pérez Morales",
+    "codigoPostal": "61189",
+    "destino": 2,
+    "peso": 3.61,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100409",
+    "cliente": "Alejandra Flores Ortega",
+    "codigoPostal": "73148",
+    "destino": 2,
+    "peso": 4.34,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100410",
+    "cliente": "Mateo Navarro Silva",
+    "codigoPostal": "45177",
+    "destino": 4,
+    "peso": 5.07,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100411",
+    "cliente": "Sebastián Mendoza Aguilar",
+    "codigoPostal": "08088",
+    "destino": 2,
+    "peso": 5.8,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100412",
+    "cliente": "Regina Rivera Navarro",
+    "codigoPostal": "61111",
+    "destino": 2,
+    "peso": 6.53,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100413",
+    "cliente": "Paola López Ramírez",
+    "codigoPostal": "52945",
+    "destino": 4,
+    "peso": 7.26,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100414",
+    "cliente": "Mariana Ortega Luna",
+    "codigoPostal": "36996",
+    "destino": 4,
+    "peso": 7.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100415",
+    "cliente": "Regina Navarro Silva",
+    "codigoPostal": "62025",
+    "destino": 3,
+    "peso": 8.72,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100416",
+    "cliente": "Andrés López Ramírez",
+    "codigoPostal": "51154",
+    "destino": 2,
+    "peso": 9.45,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100417",
+    "cliente": "Ximena Reyes Herrera",
+    "codigoPostal": "74739",
+    "destino": 1,
+    "peso": 10.18,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100418",
+    "cliente": "Lucía González Torres",
+    "codigoPostal": "19701",
+    "destino": 2,
+    "peso": 10.91,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100419",
+    "cliente": "Daniel Luna Cárdenas",
+    "codigoPostal": "85303",
+    "destino": 3,
+    "peso": 11.64,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100420",
+    "cliente": "Valentina Flores Ortega",
+    "codigoPostal": "62840",
+    "destino": 4,
+    "peso": 12.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100421",
+    "cliente": "Mateo López Ramírez",
+    "codigoPostal": "73567",
+    "destino": 4,
+    "peso": 13.1,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100422",
+    "cliente": "Sebastián Torres Mendoza",
+    "codigoPostal": "29624",
+    "destino": 4,
+    "peso": 13.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100423",
+    "cliente": "Daniela Vega Fuentes",
+    "codigoPostal": "69638",
+    "destino": 4,
+    "peso": 14.56,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100424",
+    "cliente": "Miguel Aguilar Méndez",
+    "codigoPostal": "28740",
+    "destino": 4,
+    "peso": 15.29,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100425",
+    "cliente": "Mateo Vega Fuentes",
+    "codigoPostal": "29952",
+    "destino": 1,
+    "peso": 16.02,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100426",
+    "cliente": "Mariana García López",
+    "codigoPostal": "26842",
+    "destino": 4,
+    "peso": 16.75,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100427",
+    "cliente": "Sebastián Ramírez Castro",
+    "codigoPostal": "20955",
+    "destino": 1,
+    "peso": 17.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100428",
+    "cliente": "Sofía Aguilar Méndez",
+    "codigoPostal": "09514",
+    "destino": 3,
+    "peso": 18.21,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100429",
+    "cliente": "Fernanda Fuentes Ibarra",
+    "codigoPostal": "34800",
+    "destino": 4,
+    "peso": 18.94,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100430",
+    "cliente": "Andrea Ortega Luna",
+    "codigoPostal": "70282",
+    "destino": 2,
+    "peso": 19.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100431",
+    "cliente": "Sebastián García López",
+    "codigoPostal": "22167",
+    "destino": 1,
+    "peso": 20.4,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100432",
+    "cliente": "Alejandro Mendoza Aguilar",
+    "codigoPostal": "95631",
+    "destino": 3,
+    "peso": 21.13,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100433",
+    "cliente": "Andrés Ortega Luna",
+    "codigoPostal": "80373",
+    "destino": 4,
+    "peso": 21.86,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100434",
+    "cliente": "Ximena Torres Mendoza",
+    "codigoPostal": "58822",
+    "destino": 3,
+    "peso": 22.59,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100435",
+    "cliente": "Fernanda Rojas Beltrán",
+    "codigoPostal": "73269",
+    "destino": 3,
+    "peso": 23.32,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100436",
+    "cliente": "Carlos Reyes Herrera",
+    "codigoPostal": "72381",
+    "destino": 1,
+    "peso": 24.05,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100437",
+    "cliente": "Ximena Castillo Rojas",
+    "codigoPostal": "88006",
+    "destino": 3,
+    "peso": 24.78,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100438",
+    "cliente": "Eduardo Campos Serrano",
+    "codigoPostal": "08566",
+    "destino": 1,
+    "peso": 1.01,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100439",
+    "cliente": "Diego Fuentes Ibarra",
+    "codigoPostal": "51801",
+    "destino": 2,
+    "peso": 1.74,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100440",
+    "cliente": "Regina Vega Fuentes",
+    "codigoPostal": "54404",
+    "destino": 3,
+    "peso": 2.47,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100441",
+    "cliente": "Diego Torres Mendoza",
+    "codigoPostal": "40974",
+    "destino": 1,
+    "peso": 3.2,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100442",
+    "cliente": "Ricardo Mendoza Aguilar",
+    "codigoPostal": "10264",
+    "destino": 3,
+    "peso": 3.93,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100443",
+    "cliente": "Isabella Rojas Beltrán",
+    "codigoPostal": "60516",
+    "destino": 4,
+    "peso": 4.66,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100444",
+    "cliente": "Fernanda Hernández Cruz",
+    "codigoPostal": "80599",
+    "destino": 2,
+    "peso": 5.39,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100445",
+    "cliente": "Natalia Castillo Rojas",
+    "codigoPostal": "27855",
+    "destino": 2,
+    "peso": 6.12,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100446",
+    "cliente": "Sebastián Navarro Silva",
+    "codigoPostal": "14710",
+    "destino": 2,
+    "peso": 6.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100447",
+    "cliente": "Diego Cruz Salazar",
+    "codigoPostal": "95388",
+    "destino": 3,
+    "peso": 7.58,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100448",
+    "cliente": "Paola Aguilar Méndez",
+    "codigoPostal": "50734",
+    "destino": 1,
+    "peso": 8.31,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100449",
+    "cliente": "Isabella Morales Vega",
+    "codigoPostal": "49237",
+    "destino": 1,
+    "peso": 9.04,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100450",
+    "cliente": "Lucía Vargas Campos",
+    "codigoPostal": "35229",
+    "destino": 3,
+    "peso": 9.77,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100451",
+    "cliente": "Alejandra Torres Mendoza",
+    "codigoPostal": "52754",
+    "destino": 4,
+    "peso": 10.5,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100452",
+    "cliente": "Ricardo Hernández Cruz",
+    "codigoPostal": "17020",
+    "destino": 4,
+    "peso": 11.23,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100453",
+    "cliente": "Fernanda Salazar Díaz",
+    "codigoPostal": "07993",
+    "destino": 1,
+    "peso": 11.96,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100454",
+    "cliente": "Fernando Reyes Herrera",
+    "codigoPostal": "17211",
+    "destino": 4,
+    "peso": 12.69,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100455",
+    "cliente": "Isabella Pérez Morales",
+    "codigoPostal": "42205",
+    "destino": 1,
+    "peso": 13.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100456",
+    "cliente": "Regina Pérez Morales",
+    "codigoPostal": "59883",
+    "destino": 4,
+    "peso": 14.15,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100457",
+    "cliente": "Ricardo Navarro Silva",
+    "codigoPostal": "53378",
+    "destino": 4,
+    "peso": 14.88,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100458",
+    "cliente": "Sofía Vega Fuentes",
+    "codigoPostal": "59120",
+    "destino": 3,
+    "peso": 15.61,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100459",
+    "cliente": "Regina Martínez Ruiz",
+    "codigoPostal": "44212",
+    "destino": 1,
+    "peso": 16.34,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100460",
+    "cliente": "Daniela García López",
+    "codigoPostal": "47774",
+    "destino": 3,
+    "peso": 17.07,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100461",
+    "cliente": "Natalia Ramírez Castro",
+    "codigoPostal": "53341",
+    "destino": 4,
+    "peso": 17.8,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100462",
+    "cliente": "Jorge Mendoza Aguilar",
+    "codigoPostal": "24890",
+    "destino": 1,
+    "peso": 18.53,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100463",
+    "cliente": "Andrés Rojas Beltrán",
+    "codigoPostal": "71987",
+    "destino": 3,
+    "peso": 19.26,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100464",
+    "cliente": "Andrés Rojas Beltrán",
+    "codigoPostal": "55586",
+    "destino": 2,
+    "peso": 19.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100465",
+    "cliente": "Mariana Aguilar Méndez",
+    "codigoPostal": "85278",
+    "destino": 2,
+    "peso": 20.72,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100466",
+    "cliente": "Andrea Sánchez Flores",
+    "codigoPostal": "29801",
+    "destino": 2,
+    "peso": 21.45,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100467",
+    "cliente": "Miguel Herrera León",
+    "codigoPostal": "62526",
+    "destino": 2,
+    "peso": 22.18,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100468",
+    "cliente": "Andrea Rivera Navarro",
+    "codigoPostal": "17106",
+    "destino": 1,
+    "peso": 22.91,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100469",
+    "cliente": "Miguel Salazar Díaz",
+    "codigoPostal": "76273",
+    "destino": 1,
+    "peso": 23.64,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100470",
+    "cliente": "Natalia Pineda Soto",
+    "codigoPostal": "70338",
+    "destino": 4,
+    "peso": 24.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100471",
+    "cliente": "Daniela Salazar Díaz",
+    "codigoPostal": "04492",
+    "destino": 4,
+    "peso": 0.6,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100472",
+    "cliente": "Javier Ramírez Castro",
+    "codigoPostal": "61059",
+    "destino": 3,
+    "peso": 1.33,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100473",
+    "cliente": "Ximena Pineda Soto",
+    "codigoPostal": "35641",
+    "destino": 1,
+    "peso": 2.06,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100474",
+    "cliente": "Emilio Fuentes Ibarra",
+    "codigoPostal": "03389",
+    "destino": 1,
+    "peso": 2.79,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100475",
+    "cliente": "Lucía Vega Fuentes",
+    "codigoPostal": "32900",
+    "destino": 4,
+    "peso": 3.52,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100476",
+    "cliente": "Diego Morales Vega",
+    "codigoPostal": "34111",
+    "destino": 4,
+    "peso": 4.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100477",
+    "cliente": "Regina Morales Vega",
+    "codigoPostal": "00760",
+    "destino": 2,
+    "peso": 4.98,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100478",
+    "cliente": "Valentina González Torres",
+    "codigoPostal": "54664",
+    "destino": 4,
+    "peso": 5.71,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100479",
+    "cliente": "Natalia López Ramírez",
+    "codigoPostal": "08600",
+    "destino": 1,
+    "peso": 6.44,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100480",
+    "cliente": "Mariana Torres Mendoza",
+    "codigoPostal": "36817",
+    "destino": 3,
+    "peso": 7.17,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100481",
+    "cliente": "Andrés Aguilar Méndez",
+    "codigoPostal": "31203",
+    "destino": 4,
+    "peso": 7.9,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100482",
+    "cliente": "Regina Mendoza Aguilar",
+    "codigoPostal": "81934",
+    "destino": 3,
+    "peso": 8.63,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100483",
+    "cliente": "Andrés Hernández Cruz",
+    "codigoPostal": "38325",
+    "destino": 4,
+    "peso": 9.36,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100484",
+    "cliente": "Diego García López",
+    "codigoPostal": "21686",
+    "destino": 2,
+    "peso": 10.09,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100485",
+    "cliente": "Andrea Vega Fuentes",
+    "codigoPostal": "54791",
+    "destino": 2,
+    "peso": 10.82,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100486",
+    "cliente": "Fernanda Vargas Campos",
+    "codigoPostal": "16777",
+    "destino": 3,
+    "peso": 11.55,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100487",
+    "cliente": "Daniel Rivera Navarro",
+    "codigoPostal": "17296",
+    "destino": 2,
+    "peso": 12.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100488",
+    "cliente": "Emilio Herrera León",
+    "codigoPostal": "04066",
+    "destino": 2,
+    "peso": 13.01,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100489",
+    "cliente": "Daniel Castillo Rojas",
+    "codigoPostal": "06764",
+    "destino": 3,
+    "peso": 13.74,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100490",
+    "cliente": "Andrea Martínez Ruiz",
+    "codigoPostal": "15822",
+    "destino": 2,
+    "peso": 14.47,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100491",
+    "cliente": "Gabriel Aguilar Méndez",
+    "codigoPostal": "56957",
+    "destino": 4,
+    "peso": 15.2,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100492",
+    "cliente": "Lucía Vargas Campos",
+    "codigoPostal": "55152",
+    "destino": 1,
+    "peso": 15.93,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100493",
+    "cliente": "Ximena Silva Cabrera",
+    "codigoPostal": "19062",
+    "destino": 4,
+    "peso": 16.66,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100494",
+    "cliente": "Sebastián López Ramírez",
+    "codigoPostal": "69065",
+    "destino": 2,
+    "peso": 17.39,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100495",
+    "cliente": "Alejandro Pérez Morales",
+    "codigoPostal": "33542",
+    "destino": 2,
+    "peso": 18.12,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100496",
+    "cliente": "Mateo Cruz Salazar",
+    "codigoPostal": "42185",
+    "destino": 4,
+    "peso": 18.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100497",
+    "cliente": "Miguel López Ramírez",
+    "codigoPostal": "98546",
+    "destino": 3,
+    "peso": 19.58,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100498",
+    "cliente": "Emilio Sánchez Flores",
+    "codigoPostal": "67774",
+    "destino": 2,
+    "peso": 20.31,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100499",
+    "cliente": "Isabella García López",
+    "codigoPostal": "71239",
+    "destino": 2,
+    "peso": 21.04,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100500",
+    "cliente": "Lucía Ramírez Castro",
+    "codigoPostal": "52358",
+    "destino": 3,
+    "peso": 21.77,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100501",
+    "cliente": "Fernanda Aguilar Méndez",
+    "codigoPostal": "54444",
+    "destino": 2,
+    "peso": 22.5,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100502",
+    "cliente": "Daniel Herrera León",
+    "codigoPostal": "68658",
+    "destino": 4,
+    "peso": 23.23,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100503",
+    "cliente": "Miguel Martínez Ruiz",
+    "codigoPostal": "57908",
+    "destino": 4,
+    "peso": 23.96,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100504",
+    "cliente": "Ricardo Luna Cárdenas",
+    "codigoPostal": "45066",
+    "destino": 2,
+    "peso": 24.69,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100505",
+    "cliente": "Isabella Flores Ortega",
+    "codigoPostal": "33777",
+    "destino": 1,
+    "peso": 0.92,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100506",
+    "cliente": "Natalia Aguilar Méndez",
+    "codigoPostal": "23868",
+    "destino": 1,
+    "peso": 1.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100507",
+    "cliente": "Andrés Martínez Ruiz",
+    "codigoPostal": "95053",
+    "destino": 3,
+    "peso": 2.38,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100508",
+    "cliente": "Andrea Fuentes Ibarra",
+    "codigoPostal": "74279",
+    "destino": 3,
+    "peso": 3.11,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100509",
+    "cliente": "Natalia Salazar Díaz",
+    "codigoPostal": "52051",
+    "destino": 4,
+    "peso": 3.84,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100510",
+    "cliente": "Ximena Luna Cárdenas",
+    "codigoPostal": "32662",
+    "destino": 2,
+    "peso": 4.57,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100511",
+    "cliente": "Camila Reyes Herrera",
+    "codigoPostal": "65650",
+    "destino": 1,
+    "peso": 5.3,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100512",
+    "cliente": "Andrea López Ramírez",
+    "codigoPostal": "29354",
+    "destino": 1,
+    "peso": 6.03,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100513",
+    "cliente": "Eduardo Salazar Díaz",
+    "codigoPostal": "31847",
+    "destino": 1,
+    "peso": 6.76,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100514",
+    "cliente": "Sebastián Gutiérrez Pineda",
+    "codigoPostal": "85829",
+    "destino": 4,
+    "peso": 7.49,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100515",
+    "cliente": "Lucía Vega Fuentes",
+    "codigoPostal": "17716",
+    "destino": 4,
+    "peso": 8.22,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100516",
+    "cliente": "Regina Navarro Silva",
+    "codigoPostal": "66617",
+    "destino": 4,
+    "peso": 8.95,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100517",
+    "cliente": "Fernanda Hernández Cruz",
+    "codigoPostal": "66468",
+    "destino": 3,
+    "peso": 9.68,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100518",
+    "cliente": "Emilio Hernández Cruz",
+    "codigoPostal": "31453",
+    "destino": 4,
+    "peso": 10.41,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100519",
+    "cliente": "Regina Vega Fuentes",
+    "codigoPostal": "84807",
+    "destino": 3,
+    "peso": 11.14,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100520",
+    "cliente": "Sebastián Pérez Morales",
+    "codigoPostal": "97573",
+    "destino": 2,
+    "peso": 11.87,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100521",
+    "cliente": "Mariana Hernández Cruz",
+    "codigoPostal": "83473",
+    "destino": 3,
+    "peso": 12.6,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100522",
+    "cliente": "Alejandro Rivera Navarro",
+    "codigoPostal": "58907",
+    "destino": 4,
+    "peso": 13.33,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100523",
+    "cliente": "Fernando Fuentes Ibarra",
+    "codigoPostal": "88891",
+    "destino": 2,
+    "peso": 14.06,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100524",
+    "cliente": "Miguel Reyes Herrera",
+    "codigoPostal": "34289",
+    "destino": 1,
+    "peso": 14.79,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100525",
+    "cliente": "Jorge Luna Cárdenas",
+    "codigoPostal": "34882",
+    "destino": 1,
+    "peso": 15.52,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100526",
+    "cliente": "Ricardo Herrera León",
+    "codigoPostal": "90153",
+    "destino": 1,
+    "peso": 16.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100527",
+    "cliente": "Fernando Gutiérrez Pineda",
+    "codigoPostal": "79491",
+    "destino": 1,
+    "peso": 16.98,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100528",
+    "cliente": "Mariana Salazar Díaz",
+    "codigoPostal": "77266",
+    "destino": 4,
+    "peso": 17.71,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100529",
+    "cliente": "Miguel Gutiérrez Pineda",
+    "codigoPostal": "52306",
+    "destino": 2,
+    "peso": 18.44,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100530",
+    "cliente": "Gabriel Campos Serrano",
+    "codigoPostal": "78148",
+    "destino": 1,
+    "peso": 19.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100531",
+    "cliente": "Daniela Ramírez Castro",
+    "codigoPostal": "73053",
+    "destino": 4,
+    "peso": 19.9,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100532",
+    "cliente": "Isabella Pineda Soto",
+    "codigoPostal": "99678",
+    "destino": 4,
+    "peso": 20.63,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100533",
+    "cliente": "Valentina Campos Serrano",
+    "codigoPostal": "22474",
+    "destino": 2,
+    "peso": 21.36,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100534",
+    "cliente": "Ricardo Pineda Soto",
+    "codigoPostal": "18082",
+    "destino": 3,
+    "peso": 22.09,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100535",
+    "cliente": "Mariana Ramírez Castro",
+    "codigoPostal": "60321",
+    "destino": 3,
+    "peso": 22.82,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100536",
+    "cliente": "Ricardo Pineda Soto",
+    "codigoPostal": "22725",
+    "destino": 3,
+    "peso": 23.55,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100537",
+    "cliente": "Ricardo González Torres",
+    "codigoPostal": "01393",
+    "destino": 1,
+    "peso": 24.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100538",
+    "cliente": "Ricardo García López",
+    "codigoPostal": "85574",
+    "destino": 3,
+    "peso": 0.51,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100539",
+    "cliente": "Eduardo Fuentes Ibarra",
+    "codigoPostal": "74087",
+    "destino": 2,
+    "peso": 1.24,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100540",
+    "cliente": "Natalia Pineda Soto",
+    "codigoPostal": "28439",
+    "destino": 2,
+    "peso": 1.97,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100541",
+    "cliente": "Mariana Vargas Campos",
+    "codigoPostal": "55191",
+    "destino": 4,
+    "peso": 2.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100542",
+    "cliente": "Daniel Gutiérrez Pineda",
+    "codigoPostal": "17308",
+    "destino": 3,
+    "peso": 3.43,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100543",
+    "cliente": "Emilio Vargas Campos",
+    "codigoPostal": "52109",
+    "destino": 3,
+    "peso": 4.16,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100544",
+    "cliente": "Gabriel Vega Fuentes",
+    "codigoPostal": "35965",
+    "destino": 4,
+    "peso": 4.89,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100545",
+    "cliente": "Mateo Sánchez Flores",
+    "codigoPostal": "96499",
+    "destino": 3,
+    "peso": 5.62,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100546",
+    "cliente": "Carlos Herrera León",
+    "codigoPostal": "01565",
+    "destino": 3,
+    "peso": 6.35,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100547",
+    "cliente": "Fernando Pérez Morales",
+    "codigoPostal": "17000",
+    "destino": 3,
+    "peso": 7.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100548",
+    "cliente": "Camila Luna Cárdenas",
+    "codigoPostal": "61919",
+    "destino": 3,
+    "peso": 7.81,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100549",
+    "cliente": "Miguel Aguilar Méndez",
+    "codigoPostal": "23316",
+    "destino": 4,
+    "peso": 8.54,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100550",
+    "cliente": "Andrea Aguilar Méndez",
+    "codigoPostal": "68555",
+    "destino": 2,
+    "peso": 9.27,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100551",
+    "cliente": "Regina Pineda Soto",
+    "codigoPostal": "41013",
+    "destino": 1,
+    "peso": 10.0,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100552",
+    "cliente": "Regina Castillo Rojas",
+    "codigoPostal": "21265",
+    "destino": 4,
+    "peso": 10.73,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100553",
+    "cliente": "Mariana Silva Cabrera",
+    "codigoPostal": "62542",
+    "destino": 4,
+    "peso": 11.46,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100554",
+    "cliente": "Sofía Ortega Luna",
+    "codigoPostal": "50639",
+    "destino": 2,
+    "peso": 12.19,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100555",
+    "cliente": "Ricardo Pérez Morales",
+    "codigoPostal": "00803",
+    "destino": 2,
+    "peso": 12.92,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100556",
+    "cliente": "Emilio Mendoza Aguilar",
+    "codigoPostal": "53419",
+    "destino": 4,
+    "peso": 13.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100557",
+    "cliente": "Sofía Pérez Morales",
+    "codigoPostal": "02748",
+    "destino": 1,
+    "peso": 14.38,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100558",
+    "cliente": "Daniel Mendoza Aguilar",
+    "codigoPostal": "98374",
+    "destino": 2,
+    "peso": 15.11,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100559",
+    "cliente": "Diego Fuentes Ibarra",
+    "codigoPostal": "89232",
+    "destino": 2,
+    "peso": 15.84,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100560",
+    "cliente": "Mateo Castillo Rojas",
+    "codigoPostal": "10684",
+    "destino": 3,
+    "peso": 16.57,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100561",
+    "cliente": "Mateo Hernández Cruz",
+    "codigoPostal": "76777",
+    "destino": 2,
+    "peso": 17.3,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100562",
+    "cliente": "Emilio Fuentes Ibarra",
+    "codigoPostal": "50173",
+    "destino": 4,
+    "peso": 18.03,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100563",
+    "cliente": "Ricardo Fuentes Ibarra",
+    "codigoPostal": "07138",
+    "destino": 4,
+    "peso": 18.76,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100564",
+    "cliente": "Camila Mendoza Aguilar",
+    "codigoPostal": "98839",
+    "destino": 1,
+    "peso": 19.49,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100565",
+    "cliente": "Sofía Campos Serrano",
+    "codigoPostal": "74222",
+    "destino": 3,
+    "peso": 20.22,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100566",
+    "cliente": "Natalia Aguilar Méndez",
+    "codigoPostal": "00010",
+    "destino": 2,
+    "peso": 20.95,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100567",
+    "cliente": "Daniel Castillo Rojas",
+    "codigoPostal": "51779",
+    "destino": 3,
+    "peso": 21.68,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100568",
+    "cliente": "Carlos Cruz Salazar",
+    "codigoPostal": "97076",
+    "destino": 4,
+    "peso": 22.41,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100569",
+    "cliente": "Ximena Martínez Ruiz",
+    "codigoPostal": "78139",
+    "destino": 1,
+    "peso": 23.14,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100570",
+    "cliente": "Andrea Silva Cabrera",
+    "codigoPostal": "47749",
+    "destino": 3,
+    "peso": 23.87,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100571",
+    "cliente": "Isabella Flores Ortega",
+    "codigoPostal": "25216",
+    "destino": 1,
+    "peso": 24.6,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100572",
+    "cliente": "Gabriel Salazar Díaz",
+    "codigoPostal": "91599",
+    "destino": 4,
+    "peso": 0.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100573",
+    "cliente": "Ximena Luna Cárdenas",
+    "codigoPostal": "58629",
+    "destino": 4,
+    "peso": 1.56,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100574",
+    "cliente": "Fernando Vargas Campos",
+    "codigoPostal": "19567",
+    "destino": 2,
+    "peso": 2.29,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100575",
+    "cliente": "Carlos Gutiérrez Pineda",
+    "codigoPostal": "42780",
+    "destino": 4,
+    "peso": 3.02,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100576",
+    "cliente": "Andrea Mendoza Aguilar",
+    "codigoPostal": "30874",
+    "destino": 3,
+    "peso": 3.75,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100577",
+    "cliente": "Sofía Herrera León",
+    "codigoPostal": "07400",
+    "destino": 4,
+    "peso": 4.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100578",
+    "cliente": "Sofía Sánchez Flores",
+    "codigoPostal": "37248",
+    "destino": 3,
+    "peso": 5.21,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100579",
+    "cliente": "Andrés Torres Mendoza",
+    "codigoPostal": "29700",
+    "destino": 1,
+    "peso": 5.94,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100580",
+    "cliente": "Jorge Sánchez Flores",
+    "codigoPostal": "03733",
+    "destino": 4,
+    "peso": 6.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100581",
+    "cliente": "Mateo Reyes Herrera",
+    "codigoPostal": "84834",
+    "destino": 4,
+    "peso": 7.4,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100582",
+    "cliente": "Javier Luna Cárdenas",
+    "codigoPostal": "59756",
+    "destino": 2,
+    "peso": 8.13,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100583",
+    "cliente": "Fernando García López",
+    "codigoPostal": "85965",
+    "destino": 2,
+    "peso": 8.86,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100584",
+    "cliente": "Gabriel Gutiérrez Pineda",
+    "codigoPostal": "39631",
+    "destino": 2,
+    "peso": 9.59,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100585",
+    "cliente": "Daniel Sánchez Flores",
+    "codigoPostal": "38021",
+    "destino": 1,
+    "peso": 10.32,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100586",
+    "cliente": "Andrea Vargas Campos",
+    "codigoPostal": "33844",
+    "destino": 4,
+    "peso": 11.05,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100587",
+    "cliente": "Alejandro Luna Cárdenas",
+    "codigoPostal": "68580",
+    "destino": 1,
+    "peso": 11.78,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100588",
+    "cliente": "Valentina Castillo Rojas",
+    "codigoPostal": "37207",
+    "destino": 2,
+    "peso": 12.51,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100589",
+    "cliente": "Daniela Sánchez Flores",
+    "codigoPostal": "50306",
+    "destino": 3,
+    "peso": 13.24,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100590",
+    "cliente": "Alejandro Rojas Beltrán",
+    "codigoPostal": "21602",
+    "destino": 3,
+    "peso": 13.97,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100591",
+    "cliente": "Regina Castillo Rojas",
+    "codigoPostal": "55897",
+    "destino": 1,
+    "peso": 14.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100592",
+    "cliente": "Valentina Castillo Rojas",
+    "codigoPostal": "74904",
+    "destino": 3,
+    "peso": 15.43,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100593",
+    "cliente": "Isabella Aguilar Méndez",
+    "codigoPostal": "47097",
+    "destino": 2,
+    "peso": 16.16,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100594",
+    "cliente": "Mateo Luna Cárdenas",
+    "codigoPostal": "84706",
+    "destino": 2,
+    "peso": 16.89,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100595",
+    "cliente": "Carlos Flores Ortega",
+    "codigoPostal": "69228",
+    "destino": 2,
+    "peso": 17.62,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100596",
+    "cliente": "Miguel Fuentes Ibarra",
+    "codigoPostal": "21681",
+    "destino": 2,
+    "peso": 18.35,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100597",
+    "cliente": "Ximena Martínez Ruiz",
+    "codigoPostal": "10528",
+    "destino": 1,
+    "peso": 19.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100598",
+    "cliente": "Camila Hernández Cruz",
+    "codigoPostal": "22245",
+    "destino": 2,
+    "peso": 19.81,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100599",
+    "cliente": "Ricardo García López",
+    "codigoPostal": "52700",
+    "destino": 2,
+    "peso": 20.54,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100600",
+    "cliente": "Sebastián Ramírez Castro",
+    "codigoPostal": "73061",
+    "destino": 2,
+    "peso": 21.27,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100601",
+    "cliente": "Sebastián Ramírez Castro",
+    "codigoPostal": "32158",
+    "destino": 1,
+    "peso": 22.0,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100602",
+    "cliente": "Mateo Torres Mendoza",
+    "codigoPostal": "95927",
+    "destino": 2,
+    "peso": 22.73,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100603",
+    "cliente": "Mariana Campos Serrano",
+    "codigoPostal": "44352",
+    "destino": 1,
+    "peso": 23.46,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100604",
+    "cliente": "Mateo González Torres",
+    "codigoPostal": "24421",
+    "destino": 1,
+    "peso": 24.19,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100605",
+    "cliente": "Alejandro Gutiérrez Pineda",
+    "codigoPostal": "05194",
+    "destino": 3,
+    "peso": 24.92,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100606",
+    "cliente": "Camila Navarro Silva",
+    "codigoPostal": "59029",
+    "destino": 1,
+    "peso": 1.15,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100607",
+    "cliente": "Javier Silva Cabrera",
+    "codigoPostal": "04973",
+    "destino": 3,
+    "peso": 1.88,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100608",
+    "cliente": "Gabriel Flores Ortega",
+    "codigoPostal": "88372",
+    "destino": 1,
+    "peso": 2.61,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100609",
+    "cliente": "Lucía Hernández Cruz",
+    "codigoPostal": "23149",
+    "destino": 2,
+    "peso": 3.34,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100610",
+    "cliente": "Natalia Rojas Beltrán",
+    "codigoPostal": "85853",
+    "destino": 1,
+    "peso": 4.07,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100611",
+    "cliente": "Fernanda García López",
+    "codigoPostal": "44308",
+    "destino": 4,
+    "peso": 4.8,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100612",
+    "cliente": "Gabriel Flores Ortega",
+    "codigoPostal": "80458",
+    "destino": 3,
+    "peso": 5.53,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100613",
+    "cliente": "Alejandro Flores Ortega",
+    "codigoPostal": "82434",
+    "destino": 2,
+    "peso": 6.26,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100614",
+    "cliente": "Renata Mendoza Aguilar",
+    "codigoPostal": "57562",
+    "destino": 3,
+    "peso": 6.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100615",
+    "cliente": "Jorge García López",
+    "codigoPostal": "51538",
+    "destino": 2,
+    "peso": 7.72,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100616",
+    "cliente": "Jorge González Torres",
+    "codigoPostal": "07487",
+    "destino": 1,
+    "peso": 8.45,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100617",
+    "cliente": "Renata Reyes Herrera",
+    "codigoPostal": "70990",
+    "destino": 2,
+    "peso": 9.18,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100618",
+    "cliente": "Mateo Fuentes Ibarra",
+    "codigoPostal": "92798",
+    "destino": 2,
+    "peso": 9.91,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100619",
+    "cliente": "Alejandro Herrera León",
+    "codigoPostal": "08808",
+    "destino": 1,
+    "peso": 10.64,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100620",
+    "cliente": "Paola Vega Fuentes",
+    "codigoPostal": "70555",
+    "destino": 3,
+    "peso": 11.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100621",
+    "cliente": "Sebastián Pineda Soto",
+    "codigoPostal": "28185",
+    "destino": 4,
+    "peso": 12.1,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100622",
+    "cliente": "Renata Hernández Cruz",
+    "codigoPostal": "89581",
+    "destino": 1,
+    "peso": 12.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100623",
+    "cliente": "Regina Luna Cárdenas",
+    "codigoPostal": "90509",
+    "destino": 4,
+    "peso": 13.56,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100624",
+    "cliente": "Lucía Rivera Navarro",
+    "codigoPostal": "17651",
+    "destino": 2,
+    "peso": 14.29,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100625",
+    "cliente": "Fernanda Pineda Soto",
+    "codigoPostal": "67372",
+    "destino": 4,
+    "peso": 15.02,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100626",
+    "cliente": "Daniel Vega Fuentes",
+    "codigoPostal": "10201",
+    "destino": 3,
+    "peso": 15.75,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100627",
+    "cliente": "Miguel López Ramírez",
+    "codigoPostal": "92620",
+    "destino": 1,
+    "peso": 16.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100628",
+    "cliente": "Daniela Silva Cabrera",
+    "codigoPostal": "62922",
+    "destino": 4,
+    "peso": 17.21,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100629",
+    "cliente": "Andrea Mendoza Aguilar",
+    "codigoPostal": "22867",
+    "destino": 2,
+    "peso": 17.94,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100630",
+    "cliente": "Diego Aguilar Méndez",
+    "codigoPostal": "47140",
+    "destino": 3,
+    "peso": 18.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100631",
+    "cliente": "Javier Flores Ortega",
+    "codigoPostal": "58554",
+    "destino": 4,
+    "peso": 19.4,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100632",
+    "cliente": "Ximena Vega Fuentes",
+    "codigoPostal": "01508",
+    "destino": 4,
+    "peso": 20.13,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100633",
+    "cliente": "Alejandro Fuentes Ibarra",
+    "codigoPostal": "57407",
+    "destino": 4,
+    "peso": 20.86,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100634",
+    "cliente": "Lucía López Ramírez",
+    "codigoPostal": "09638",
+    "destino": 3,
+    "peso": 21.59,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100635",
+    "cliente": "Camila Silva Cabrera",
+    "codigoPostal": "46370",
+    "destino": 2,
+    "peso": 22.32,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100636",
+    "cliente": "Daniel Navarro Silva",
+    "codigoPostal": "14280",
+    "destino": 2,
+    "peso": 23.05,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100637",
+    "cliente": "Alejandro Pineda Soto",
+    "codigoPostal": "27880",
+    "destino": 3,
+    "peso": 23.78,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100638",
+    "cliente": "Andrés Morales Vega",
+    "codigoPostal": "34207",
+    "destino": 2,
+    "peso": 24.51,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100639",
+    "cliente": "Jorge Aguilar Méndez",
+    "codigoPostal": "36190",
+    "destino": 4,
+    "peso": 0.74,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100640",
+    "cliente": "Camila Pineda Soto",
+    "codigoPostal": "62325",
+    "destino": 2,
+    "peso": 1.47,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100641",
+    "cliente": "Mateo Aguilar Méndez",
+    "codigoPostal": "43395",
+    "destino": 1,
+    "peso": 2.2,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100642",
+    "cliente": "Natalia Hernández Cruz",
+    "codigoPostal": "78834",
+    "destino": 4,
+    "peso": 2.93,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100643",
+    "cliente": "Alejandra González Torres",
+    "codigoPostal": "14568",
+    "destino": 1,
+    "peso": 3.66,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100644",
+    "cliente": "Miguel Martínez Ruiz",
+    "codigoPostal": "96202",
+    "destino": 4,
+    "peso": 4.39,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100645",
+    "cliente": "Andrea Luna Cárdenas",
+    "codigoPostal": "10539",
+    "destino": 4,
+    "peso": 5.12,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100646",
+    "cliente": "Alejandro Martínez Ruiz",
+    "codigoPostal": "77758",
+    "destino": 1,
+    "peso": 5.85,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100647",
+    "cliente": "Daniela Gutiérrez Pineda",
+    "codigoPostal": "09516",
+    "destino": 4,
+    "peso": 6.58,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100648",
+    "cliente": "Camila Vega Fuentes",
+    "codigoPostal": "84809",
+    "destino": 1,
+    "peso": 7.31,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100649",
+    "cliente": "Isabella Castillo Rojas",
+    "codigoPostal": "06448",
+    "destino": 3,
+    "peso": 8.04,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100650",
+    "cliente": "Alejandra Ramírez Castro",
+    "codigoPostal": "46309",
+    "destino": 1,
+    "peso": 8.77,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100651",
+    "cliente": "Isabella Torres Mendoza",
+    "codigoPostal": "63811",
+    "destino": 3,
+    "peso": 9.5,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100652",
+    "cliente": "Regina Pérez Morales",
+    "codigoPostal": "80521",
+    "destino": 3,
+    "peso": 10.23,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100653",
+    "cliente": "Daniela Fuentes Ibarra",
+    "codigoPostal": "58036",
+    "destino": 3,
+    "peso": 10.96,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100654",
+    "cliente": "Sebastián Pineda Soto",
+    "codigoPostal": "66711",
+    "destino": 4,
+    "peso": 11.69,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100655",
+    "cliente": "Andrea Herrera León",
+    "codigoPostal": "78056",
+    "destino": 3,
+    "peso": 12.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100656",
+    "cliente": "Daniela Reyes Herrera",
+    "codigoPostal": "32738",
+    "destino": 3,
+    "peso": 13.15,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100657",
+    "cliente": "Carlos Rojas Beltrán",
+    "codigoPostal": "17327",
+    "destino": 3,
+    "peso": 13.88,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100658",
+    "cliente": "Sebastián Salazar Díaz",
+    "codigoPostal": "55167",
+    "destino": 2,
+    "peso": 14.61,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100659",
+    "cliente": "Andrés Ramírez Castro",
+    "codigoPostal": "52681",
+    "destino": 2,
+    "peso": 15.34,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100660",
+    "cliente": "Ximena Mendoza Aguilar",
+    "codigoPostal": "53522",
+    "destino": 2,
+    "peso": 16.07,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100661",
+    "cliente": "Lucía Rivera Navarro",
+    "codigoPostal": "89324",
+    "destino": 4,
+    "peso": 16.8,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100662",
+    "cliente": "Jorge López Ramírez",
+    "codigoPostal": "22323",
+    "destino": 2,
+    "peso": 17.53,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100663",
+    "cliente": "Ximena Castillo Rojas",
+    "codigoPostal": "50540",
+    "destino": 4,
+    "peso": 18.26,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100664",
+    "cliente": "Miguel Sánchez Flores",
+    "codigoPostal": "43352",
+    "destino": 3,
+    "peso": 18.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100665",
+    "cliente": "Fernando López Ramírez",
+    "codigoPostal": "05447",
+    "destino": 3,
+    "peso": 19.72,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100666",
+    "cliente": "Emilio Torres Mendoza",
+    "codigoPostal": "67134",
+    "destino": 4,
+    "peso": 20.45,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100667",
+    "cliente": "Carlos Campos Serrano",
+    "codigoPostal": "81449",
+    "destino": 1,
+    "peso": 21.18,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100668",
+    "cliente": "Ximena Ortega Luna",
+    "codigoPostal": "94386",
+    "destino": 1,
+    "peso": 21.91,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100669",
+    "cliente": "Diego Ramírez Castro",
+    "codigoPostal": "42602",
+    "destino": 2,
+    "peso": 22.64,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100670",
+    "cliente": "Emilio Cruz Salazar",
+    "codigoPostal": "14778",
+    "destino": 2,
+    "peso": 23.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100671",
+    "cliente": "Daniela Pineda Soto",
+    "codigoPostal": "27548",
+    "destino": 4,
+    "peso": 24.1,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100672",
+    "cliente": "Ricardo Castillo Rojas",
+    "codigoPostal": "35774",
+    "destino": 1,
+    "peso": 24.83,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100673",
+    "cliente": "Jorge Ramírez Castro",
+    "codigoPostal": "10563",
+    "destino": 4,
+    "peso": 1.06,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100674",
+    "cliente": "Javier Torres Mendoza",
+    "codigoPostal": "44307",
+    "destino": 1,
+    "peso": 1.79,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100675",
+    "cliente": "Carlos Rivera Navarro",
+    "codigoPostal": "92731",
+    "destino": 2,
+    "peso": 2.52,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100676",
+    "cliente": "Jorge Sánchez Flores",
+    "codigoPostal": "05411",
+    "destino": 4,
+    "peso": 3.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100677",
+    "cliente": "Regina Campos Serrano",
+    "codigoPostal": "08475",
+    "destino": 3,
+    "peso": 3.98,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100678",
+    "cliente": "Jorge López Ramírez",
+    "codigoPostal": "57618",
+    "destino": 4,
+    "peso": 4.71,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100679",
+    "cliente": "Natalia González Torres",
+    "codigoPostal": "93487",
+    "destino": 1,
+    "peso": 5.44,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100680",
+    "cliente": "Emilio Castillo Rojas",
+    "codigoPostal": "05884",
+    "destino": 2,
+    "peso": 6.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100681",
+    "cliente": "Natalia Pineda Soto",
+    "codigoPostal": "45234",
+    "destino": 1,
+    "peso": 6.9,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100682",
+    "cliente": "Valentina López Ramírez",
+    "codigoPostal": "07672",
+    "destino": 4,
+    "peso": 7.63,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100683",
+    "cliente": "Andrés Rojas Beltrán",
+    "codigoPostal": "52679",
+    "destino": 4,
+    "peso": 8.36,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100684",
+    "cliente": "Gabriel Vega Fuentes",
+    "codigoPostal": "00219",
+    "destino": 2,
+    "peso": 9.09,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100685",
+    "cliente": "Javier Rivera Navarro",
+    "codigoPostal": "46307",
+    "destino": 2,
+    "peso": 9.82,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100686",
+    "cliente": "Camila Ortega Luna",
+    "codigoPostal": "78001",
+    "destino": 2,
+    "peso": 10.55,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100687",
+    "cliente": "Andrea Aguilar Méndez",
+    "codigoPostal": "17782",
+    "destino": 2,
+    "peso": 11.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100688",
+    "cliente": "Natalia Navarro Silva",
+    "codigoPostal": "23709",
+    "destino": 4,
+    "peso": 12.01,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100689",
+    "cliente": "Javier Ramírez Castro",
+    "codigoPostal": "70984",
+    "destino": 3,
+    "peso": 12.74,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100690",
+    "cliente": "Paola García López",
+    "codigoPostal": "67914",
+    "destino": 2,
+    "peso": 13.47,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100691",
+    "cliente": "Sebastián Ramírez Castro",
+    "codigoPostal": "73341",
+    "destino": 1,
+    "peso": 14.2,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100692",
+    "cliente": "Fernando Rivera Navarro",
+    "codigoPostal": "27221",
+    "destino": 1,
+    "peso": 14.93,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100693",
+    "cliente": "Andrea Vega Fuentes",
+    "codigoPostal": "23038",
+    "destino": 3,
+    "peso": 15.66,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100694",
+    "cliente": "Valentina Vega Fuentes",
+    "codigoPostal": "78948",
+    "destino": 1,
+    "peso": 16.39,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100695",
+    "cliente": "Sebastián González Torres",
+    "codigoPostal": "77512",
+    "destino": 4,
+    "peso": 17.12,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100696",
+    "cliente": "Mariana Vargas Campos",
+    "codigoPostal": "93955",
+    "destino": 3,
+    "peso": 17.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100697",
+    "cliente": "Andrea Morales Vega",
+    "codigoPostal": "82763",
+    "destino": 4,
+    "peso": 18.58,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100698",
+    "cliente": "Sebastián Flores Ortega",
+    "codigoPostal": "72389",
+    "destino": 4,
+    "peso": 19.31,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100699",
+    "cliente": "Fernando Ortega Luna",
+    "codigoPostal": "03937",
+    "destino": 2,
+    "peso": 20.04,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100700",
+    "cliente": "Fernando Fuentes Ibarra",
+    "codigoPostal": "75351",
+    "destino": 3,
+    "peso": 20.77,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100701",
+    "cliente": "Andrea Luna Cárdenas",
+    "codigoPostal": "74956",
+    "destino": 3,
+    "peso": 21.5,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100702",
+    "cliente": "Alejandro López Ramírez",
+    "codigoPostal": "39204",
+    "destino": 2,
+    "peso": 22.23,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100703",
+    "cliente": "Ximena Sánchez Flores",
+    "codigoPostal": "72411",
+    "destino": 3,
+    "peso": 22.96,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100704",
+    "cliente": "Emilio Rivera Navarro",
+    "codigoPostal": "49690",
+    "destino": 3,
+    "peso": 23.69,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100705",
+    "cliente": "Paola López Ramírez",
+    "codigoPostal": "95771",
+    "destino": 4,
+    "peso": 24.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100706",
+    "cliente": "Miguel Pérez Morales",
+    "codigoPostal": "10891",
+    "destino": 2,
+    "peso": 0.65,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100707",
+    "cliente": "Ricardo Aguilar Méndez",
+    "codigoPostal": "95590",
+    "destino": 2,
+    "peso": 1.38,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100708",
+    "cliente": "Javier Pérez Morales",
+    "codigoPostal": "17313",
+    "destino": 1,
+    "peso": 2.11,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100709",
+    "cliente": "Camila Salazar Díaz",
+    "codigoPostal": "86166",
+    "destino": 3,
+    "peso": 2.84,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100710",
+    "cliente": "Jorge López Ramírez",
+    "codigoPostal": "41494",
+    "destino": 2,
+    "peso": 3.57,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100711",
+    "cliente": "Eduardo Ramírez Castro",
+    "codigoPostal": "11232",
+    "destino": 2,
+    "peso": 4.3,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100712",
+    "cliente": "Alejandro Reyes Herrera",
+    "codigoPostal": "93089",
+    "destino": 4,
+    "peso": 5.03,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100713",
+    "cliente": "Mariana Castillo Rojas",
+    "codigoPostal": "15689",
+    "destino": 4,
+    "peso": 5.76,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100714",
+    "cliente": "Ximena Silva Cabrera",
+    "codigoPostal": "81852",
+    "destino": 3,
+    "peso": 6.49,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100715",
+    "cliente": "Emilio López Ramírez",
+    "codigoPostal": "79115",
+    "destino": 4,
+    "peso": 7.22,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100716",
+    "cliente": "Gabriel Fuentes Ibarra",
+    "codigoPostal": "65991",
+    "destino": 2,
+    "peso": 7.95,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100717",
+    "cliente": "Miguel Morales Vega",
+    "codigoPostal": "39408",
+    "destino": 1,
+    "peso": 8.68,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100718",
+    "cliente": "Fernando Martínez Ruiz",
+    "codigoPostal": "69543",
+    "destino": 4,
+    "peso": 9.41,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100719",
+    "cliente": "Miguel Castillo Rojas",
+    "codigoPostal": "64737",
+    "destino": 2,
+    "peso": 10.14,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100720",
+    "cliente": "Camila González Torres",
+    "codigoPostal": "71392",
+    "destino": 3,
+    "peso": 10.87,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100721",
+    "cliente": "Eduardo Vega Fuentes",
+    "codigoPostal": "63504",
+    "destino": 2,
+    "peso": 11.6,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100722",
+    "cliente": "Andrea Campos Serrano",
+    "codigoPostal": "37275",
+    "destino": 2,
+    "peso": 12.33,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100723",
+    "cliente": "Javier Fuentes Ibarra",
+    "codigoPostal": "74054",
+    "destino": 3,
+    "peso": 13.06,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100724",
+    "cliente": "Eduardo Cruz Salazar",
+    "codigoPostal": "71028",
+    "destino": 1,
+    "peso": 13.79,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100725",
+    "cliente": "Eduardo Pineda Soto",
+    "codigoPostal": "92128",
+    "destino": 1,
+    "peso": 14.52,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100726",
+    "cliente": "Regina García López",
+    "codigoPostal": "01004",
+    "destino": 4,
+    "peso": 15.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100727",
+    "cliente": "Eduardo Castillo Rojas",
+    "codigoPostal": "02359",
+    "destino": 2,
+    "peso": 15.98,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100728",
+    "cliente": "Mariana Hernández Cruz",
+    "codigoPostal": "45196",
+    "destino": 1,
+    "peso": 16.71,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100729",
+    "cliente": "Renata Ramírez Castro",
+    "codigoPostal": "60818",
+    "destino": 3,
+    "peso": 17.44,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100730",
+    "cliente": "Sebastián Salazar Díaz",
+    "codigoPostal": "14363",
+    "destino": 1,
+    "peso": 18.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100731",
+    "cliente": "Gabriel Silva Cabrera",
+    "codigoPostal": "76303",
+    "destino": 3,
+    "peso": 18.9,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100732",
+    "cliente": "Natalia Sánchez Flores",
+    "codigoPostal": "18492",
+    "destino": 1,
+    "peso": 19.63,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100733",
+    "cliente": "Renata Mendoza Aguilar",
+    "codigoPostal": "54606",
+    "destino": 3,
+    "peso": 20.36,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100734",
+    "cliente": "Daniel Morales Vega",
+    "codigoPostal": "07395",
+    "destino": 2,
+    "peso": 21.09,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100735",
+    "cliente": "Mariana Vargas Campos",
+    "codigoPostal": "54262",
+    "destino": 4,
+    "peso": 21.82,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100736",
+    "cliente": "Diego Castillo Rojas",
+    "codigoPostal": "34098",
+    "destino": 4,
+    "peso": 22.55,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100737",
+    "cliente": "Diego Salazar Díaz",
+    "codigoPostal": "78221",
+    "destino": 3,
+    "peso": 23.28,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100738",
+    "cliente": "Alejandra González Torres",
+    "codigoPostal": "73179",
+    "destino": 2,
+    "peso": 24.01,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100739",
+    "cliente": "Emilio Rojas Beltrán",
+    "codigoPostal": "89353",
+    "destino": 3,
+    "peso": 24.74,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100740",
+    "cliente": "Mateo Pérez Morales",
+    "codigoPostal": "84764",
+    "destino": 3,
+    "peso": 0.97,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100741",
+    "cliente": "Eduardo Rojas Beltrán",
+    "codigoPostal": "41385",
+    "destino": 3,
+    "peso": 1.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100742",
+    "cliente": "Mariana González Torres",
+    "codigoPostal": "41160",
+    "destino": 1,
+    "peso": 2.43,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100743",
+    "cliente": "Mateo Silva Cabrera",
+    "codigoPostal": "57191",
+    "destino": 3,
+    "peso": 3.16,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100744",
+    "cliente": "Mariana Fuentes Ibarra",
+    "codigoPostal": "64953",
+    "destino": 1,
+    "peso": 3.89,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100745",
+    "cliente": "Mariana Navarro Silva",
+    "codigoPostal": "02407",
+    "destino": 3,
+    "peso": 4.62,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100746",
+    "cliente": "Andrés Flores Ortega",
+    "codigoPostal": "35912",
+    "destino": 4,
+    "peso": 5.35,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100747",
+    "cliente": "Miguel Morales Vega",
+    "codigoPostal": "95325",
+    "destino": 4,
+    "peso": 6.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100748",
+    "cliente": "Mariana Campos Serrano",
+    "codigoPostal": "21434",
+    "destino": 4,
+    "peso": 6.81,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100749",
+    "cliente": "Regina González Torres",
+    "codigoPostal": "74059",
+    "destino": 3,
+    "peso": 7.54,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100750",
+    "cliente": "Diego García López",
+    "codigoPostal": "93324",
+    "destino": 4,
+    "peso": 8.27,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100751",
+    "cliente": "Paola Morales Vega",
+    "codigoPostal": "52878",
+    "destino": 3,
+    "peso": 9.0,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100752",
+    "cliente": "Regina Torres Mendoza",
+    "codigoPostal": "57781",
+    "destino": 2,
+    "peso": 9.73,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100753",
+    "cliente": "Mariana Salazar Díaz",
+    "codigoPostal": "18216",
+    "destino": 1,
+    "peso": 10.46,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100754",
+    "cliente": "Alejandra Martínez Ruiz",
+    "codigoPostal": "10815",
+    "destino": 3,
+    "peso": 11.19,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100755",
+    "cliente": "Mariana Martínez Ruiz",
+    "codigoPostal": "99257",
+    "destino": 4,
+    "peso": 11.92,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100756",
+    "cliente": "Fernanda Rivera Navarro",
+    "codigoPostal": "30817",
+    "destino": 3,
+    "peso": 12.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100757",
+    "cliente": "Alejandra Campos Serrano",
+    "codigoPostal": "80661",
+    "destino": 4,
+    "peso": 13.38,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100758",
+    "cliente": "Gabriel Martínez Ruiz",
+    "codigoPostal": "35049",
+    "destino": 4,
+    "peso": 14.11,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100759",
+    "cliente": "Eduardo Flores Ortega",
+    "codigoPostal": "43664",
+    "destino": 3,
+    "peso": 14.84,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100760",
+    "cliente": "Paola Torres Mendoza",
+    "codigoPostal": "25035",
+    "destino": 3,
+    "peso": 15.57,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100761",
+    "cliente": "Alejandra Navarro Silva",
+    "codigoPostal": "69925",
+    "destino": 4,
+    "peso": 16.3,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100762",
+    "cliente": "Mariana Vargas Campos",
+    "codigoPostal": "51190",
+    "destino": 3,
+    "peso": 17.03,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100763",
+    "cliente": "Daniel Flores Ortega",
+    "codigoPostal": "18881",
+    "destino": 1,
+    "peso": 17.76,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100764",
+    "cliente": "Sebastián Ramírez Castro",
+    "codigoPostal": "81670",
+    "destino": 3,
+    "peso": 18.49,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100765",
+    "cliente": "Miguel Castillo Rojas",
+    "codigoPostal": "64784",
+    "destino": 3,
+    "peso": 19.22,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100766",
+    "cliente": "Mateo Campos Serrano",
+    "codigoPostal": "83406",
+    "destino": 1,
+    "peso": 19.95,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100767",
+    "cliente": "Regina Aguilar Méndez",
+    "codigoPostal": "19917",
+    "destino": 1,
+    "peso": 20.68,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100768",
+    "cliente": "Jorge Morales Vega",
+    "codigoPostal": "40079",
+    "destino": 3,
+    "peso": 21.41,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100769",
+    "cliente": "Javier Luna Cárdenas",
+    "codigoPostal": "24726",
+    "destino": 2,
+    "peso": 22.14,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100770",
+    "cliente": "Gabriel Pérez Morales",
+    "codigoPostal": "51865",
+    "destino": 1,
+    "peso": 22.87,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100771",
+    "cliente": "Miguel González Torres",
+    "codigoPostal": "92349",
+    "destino": 2,
+    "peso": 23.6,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100772",
+    "cliente": "Jorge González Torres",
+    "codigoPostal": "28350",
+    "destino": 4,
+    "peso": 24.33,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100773",
+    "cliente": "Carlos Gutiérrez Pineda",
+    "codigoPostal": "28937",
+    "destino": 2,
+    "peso": 0.56,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100774",
+    "cliente": "Emilio Herrera León",
+    "codigoPostal": "48578",
+    "destino": 4,
+    "peso": 1.29,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100775",
+    "cliente": "Lucía Martínez Ruiz",
+    "codigoPostal": "42693",
+    "destino": 4,
+    "peso": 2.02,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100776",
+    "cliente": "Valentina Luna Cárdenas",
+    "codigoPostal": "70615",
+    "destino": 3,
+    "peso": 2.75,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100777",
+    "cliente": "Eduardo Rivera Navarro",
+    "codigoPostal": "64613",
+    "destino": 2,
+    "peso": 3.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100778",
+    "cliente": "Diego Vega Fuentes",
+    "codigoPostal": "84308",
+    "destino": 1,
+    "peso": 4.21,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100779",
+    "cliente": "Renata Salazar Díaz",
+    "codigoPostal": "42235",
+    "destino": 4,
+    "peso": 4.94,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100780",
+    "cliente": "Diego Aguilar Méndez",
+    "codigoPostal": "34165",
+    "destino": 1,
+    "peso": 5.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100781",
+    "cliente": "Fernando López Ramírez",
+    "codigoPostal": "59389",
+    "destino": 1,
+    "peso": 6.4,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100782",
+    "cliente": "Miguel Ortega Luna",
+    "codigoPostal": "66845",
+    "destino": 4,
+    "peso": 7.13,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100783",
+    "cliente": "Mariana Flores Ortega",
+    "codigoPostal": "56645",
+    "destino": 2,
+    "peso": 7.86,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100784",
+    "cliente": "Daniela Vargas Campos",
+    "codigoPostal": "21590",
+    "destino": 4,
+    "peso": 8.59,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100785",
+    "cliente": "Sebastián Castillo Rojas",
+    "codigoPostal": "45405",
+    "destino": 2,
+    "peso": 9.32,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100786",
+    "cliente": "Isabella Aguilar Méndez",
+    "codigoPostal": "94678",
+    "destino": 4,
+    "peso": 10.05,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100787",
+    "cliente": "Alejandra López Ramírez",
+    "codigoPostal": "92494",
+    "destino": 2,
+    "peso": 10.78,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100788",
+    "cliente": "Fernando Ramírez Castro",
+    "codigoPostal": "97363",
+    "destino": 1,
+    "peso": 11.51,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100789",
+    "cliente": "Andrés Hernández Cruz",
+    "codigoPostal": "91975",
+    "destino": 2,
+    "peso": 12.24,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100790",
+    "cliente": "Sofía Pérez Morales",
+    "codigoPostal": "38057",
+    "destino": 3,
+    "peso": 12.97,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100791",
+    "cliente": "Alejandra Ramírez Castro",
+    "codigoPostal": "53561",
+    "destino": 2,
+    "peso": 13.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100792",
+    "cliente": "Jorge Reyes Herrera",
+    "codigoPostal": "05291",
+    "destino": 3,
+    "peso": 14.43,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100793",
+    "cliente": "Carlos Fuentes Ibarra",
+    "codigoPostal": "48097",
+    "destino": 2,
+    "peso": 15.16,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100794",
+    "cliente": "Valentina Luna Cárdenas",
+    "codigoPostal": "53346",
+    "destino": 1,
+    "peso": 15.89,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100795",
+    "cliente": "Regina López Ramírez",
+    "codigoPostal": "08796",
+    "destino": 4,
+    "peso": 16.62,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100796",
+    "cliente": "Mariana Aguilar Méndez",
+    "codigoPostal": "74526",
+    "destino": 2,
+    "peso": 17.35,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100797",
+    "cliente": "Ximena Hernández Cruz",
+    "codigoPostal": "10909",
+    "destino": 3,
+    "peso": 18.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100798",
+    "cliente": "Natalia Cruz Salazar",
+    "codigoPostal": "89537",
+    "destino": 4,
+    "peso": 18.81,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100799",
+    "cliente": "Javier Sánchez Flores",
+    "codigoPostal": "58333",
+    "destino": 4,
+    "peso": 19.54,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100800",
+    "cliente": "Emilio Pérez Morales",
+    "codigoPostal": "05612",
+    "destino": 2,
+    "peso": 20.27,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100801",
+    "cliente": "Alejandra Cruz Salazar",
+    "codigoPostal": "00037",
+    "destino": 2,
+    "peso": 21.0,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100802",
+    "cliente": "Ricardo Aguilar Méndez",
+    "codigoPostal": "12430",
+    "destino": 1,
+    "peso": 21.73,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100803",
+    "cliente": "Javier López Ramírez",
+    "codigoPostal": "06396",
+    "destino": 2,
+    "peso": 22.46,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100804",
+    "cliente": "Carlos Ortega Luna",
+    "codigoPostal": "46865",
+    "destino": 3,
+    "peso": 23.19,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100805",
+    "cliente": "Diego Rivera Navarro",
+    "codigoPostal": "96794",
+    "destino": 3,
+    "peso": 23.92,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100806",
+    "cliente": "Andrés López Ramírez",
+    "codigoPostal": "01014",
+    "destino": 3,
+    "peso": 24.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100807",
+    "cliente": "Alejandro Cruz Salazar",
+    "codigoPostal": "35562",
+    "destino": 2,
+    "peso": 0.88,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100808",
+    "cliente": "Carlos Gutiérrez Pineda",
+    "codigoPostal": "63357",
+    "destino": 4,
+    "peso": 1.61,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100809",
+    "cliente": "Andrea Martínez Ruiz",
+    "codigoPostal": "62955",
+    "destino": 1,
+    "peso": 2.34,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100810",
+    "cliente": "Camila Sánchez Flores",
+    "codigoPostal": "30525",
+    "destino": 4,
+    "peso": 3.07,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100811",
+    "cliente": "Ximena Pérez Morales",
+    "codigoPostal": "02120",
+    "destino": 4,
+    "peso": 3.8,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100812",
+    "cliente": "Regina Campos Serrano",
+    "codigoPostal": "31484",
+    "destino": 3,
+    "peso": 4.53,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100813",
+    "cliente": "Alejandra Ortega Luna",
+    "codigoPostal": "83410",
+    "destino": 1,
+    "peso": 5.26,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100814",
+    "cliente": "Javier Rivera Navarro",
+    "codigoPostal": "94084",
+    "destino": 4,
+    "peso": 5.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100815",
+    "cliente": "Fernando Flores Ortega",
+    "codigoPostal": "75776",
+    "destino": 2,
+    "peso": 6.72,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100816",
+    "cliente": "Alejandro Navarro Silva",
+    "codigoPostal": "83086",
+    "destino": 1,
+    "peso": 7.45,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100817",
+    "cliente": "Daniela Rojas Beltrán",
+    "codigoPostal": "68212",
+    "destino": 4,
+    "peso": 8.18,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100818",
+    "cliente": "Eduardo Silva Cabrera",
+    "codigoPostal": "29984",
+    "destino": 4,
+    "peso": 8.91,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100819",
+    "cliente": "Isabella Silva Cabrera",
+    "codigoPostal": "34542",
+    "destino": 3,
+    "peso": 9.64,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100820",
+    "cliente": "Mateo Rivera Navarro",
+    "codigoPostal": "96536",
+    "destino": 1,
+    "peso": 10.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100821",
+    "cliente": "Natalia Cruz Salazar",
+    "codigoPostal": "03022",
+    "destino": 2,
+    "peso": 11.1,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100822",
+    "cliente": "Ximena Luna Cárdenas",
+    "codigoPostal": "37429",
+    "destino": 1,
+    "peso": 11.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100823",
+    "cliente": "Andrea García López",
+    "codigoPostal": "80153",
+    "destino": 4,
+    "peso": 12.56,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100824",
+    "cliente": "Mariana Aguilar Méndez",
+    "codigoPostal": "68340",
+    "destino": 2,
+    "peso": 13.29,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100825",
+    "cliente": "Miguel Silva Cabrera",
+    "codigoPostal": "57119",
+    "destino": 3,
+    "peso": 14.02,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100826",
+    "cliente": "Camila Vargas Campos",
+    "codigoPostal": "60737",
+    "destino": 4,
+    "peso": 14.75,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100827",
+    "cliente": "Daniela Salazar Díaz",
+    "codigoPostal": "27057",
+    "destino": 2,
+    "peso": 15.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100828",
+    "cliente": "Mateo Pérez Morales",
+    "codigoPostal": "58664",
+    "destino": 1,
+    "peso": 16.21,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100829",
+    "cliente": "Mariana Silva Cabrera",
+    "codigoPostal": "10358",
+    "destino": 2,
+    "peso": 16.94,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100830",
+    "cliente": "Isabella Fuentes Ibarra",
+    "codigoPostal": "21603",
+    "destino": 4,
+    "peso": 17.67,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100831",
+    "cliente": "Javier López Ramírez",
+    "codigoPostal": "12690",
+    "destino": 1,
+    "peso": 18.4,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100832",
+    "cliente": "Emilio Flores Ortega",
+    "codigoPostal": "28524",
+    "destino": 1,
+    "peso": 19.13,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100833",
+    "cliente": "Daniel Pérez Morales",
+    "codigoPostal": "48509",
+    "destino": 2,
+    "peso": 19.86,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100834",
+    "cliente": "Valentina Rojas Beltrán",
+    "codigoPostal": "14899",
+    "destino": 4,
+    "peso": 20.59,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100835",
+    "cliente": "Daniel Castillo Rojas",
+    "codigoPostal": "60763",
+    "destino": 4,
+    "peso": 21.32,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100836",
+    "cliente": "Sofía Morales Vega",
+    "codigoPostal": "93594",
+    "destino": 2,
+    "peso": 22.05,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100837",
+    "cliente": "Mariana Salazar Díaz",
+    "codigoPostal": "53370",
+    "destino": 4,
+    "peso": 22.78,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100838",
+    "cliente": "Ricardo Aguilar Méndez",
+    "codigoPostal": "66103",
+    "destino": 3,
+    "peso": 23.51,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100839",
+    "cliente": "Emilio Rivera Navarro",
+    "codigoPostal": "74069",
+    "destino": 2,
+    "peso": 24.24,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100840",
+    "cliente": "Carlos Morales Vega",
+    "codigoPostal": "17235",
+    "destino": 2,
+    "peso": 24.97,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100841",
+    "cliente": "Natalia Salazar Díaz",
+    "codigoPostal": "08618",
+    "destino": 1,
+    "peso": 1.2,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100842",
+    "cliente": "Eduardo Herrera León",
+    "codigoPostal": "39318",
+    "destino": 4,
+    "peso": 1.93,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100843",
+    "cliente": "Renata Pérez Morales",
+    "codigoPostal": "13633",
+    "destino": 3,
+    "peso": 2.66,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100844",
+    "cliente": "Carlos Cruz Salazar",
+    "codigoPostal": "62132",
+    "destino": 4,
+    "peso": 3.39,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100845",
+    "cliente": "Gabriel Ortega Luna",
+    "codigoPostal": "01446",
+    "destino": 4,
+    "peso": 4.12,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100846",
+    "cliente": "Eduardo Castillo Rojas",
+    "codigoPostal": "20693",
+    "destino": 1,
+    "peso": 4.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100847",
+    "cliente": "Isabella Luna Cárdenas",
+    "codigoPostal": "56607",
+    "destino": 4,
+    "peso": 5.58,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100848",
+    "cliente": "Eduardo Flores Ortega",
+    "codigoPostal": "53456",
+    "destino": 4,
+    "peso": 6.31,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100849",
+    "cliente": "Carlos Fuentes Ibarra",
+    "codigoPostal": "00976",
+    "destino": 4,
+    "peso": 7.04,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100850",
+    "cliente": "Regina González Torres",
+    "codigoPostal": "46390",
+    "destino": 4,
+    "peso": 7.77,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100851",
+    "cliente": "Gabriel Flores Ortega",
+    "codigoPostal": "33009",
+    "destino": 3,
+    "peso": 8.5,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100852",
+    "cliente": "Renata García López",
+    "codigoPostal": "70107",
+    "destino": 2,
+    "peso": 9.23,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100853",
+    "cliente": "Gabriel Salazar Díaz",
+    "codigoPostal": "69334",
+    "destino": 3,
+    "peso": 9.96,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100854",
+    "cliente": "Andrea Cruz Salazar",
+    "codigoPostal": "48599",
+    "destino": 2,
+    "peso": 10.69,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100855",
+    "cliente": "Gabriel García López",
+    "codigoPostal": "96625",
+    "destino": 4,
+    "peso": 11.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100856",
+    "cliente": "Ximena Campos Serrano",
+    "codigoPostal": "24603",
+    "destino": 3,
+    "peso": 12.15,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100857",
+    "cliente": "Lucía Martínez Ruiz",
+    "codigoPostal": "54658",
+    "destino": 3,
+    "peso": 12.88,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100858",
+    "cliente": "Carlos Rojas Beltrán",
+    "codigoPostal": "05575",
+    "destino": 4,
+    "peso": 13.61,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100859",
+    "cliente": "Alejandra López Ramírez",
+    "codigoPostal": "47767",
+    "destino": 2,
+    "peso": 14.34,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100860",
+    "cliente": "Daniela Gutiérrez Pineda",
+    "codigoPostal": "89960",
+    "destino": 1,
+    "peso": 15.07,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100861",
+    "cliente": "Alejandro Ortega Luna",
+    "codigoPostal": "69745",
+    "destino": 4,
+    "peso": 15.8,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100862",
+    "cliente": "Mateo Hernández Cruz",
+    "codigoPostal": "36841",
+    "destino": 3,
+    "peso": 16.53,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100863",
+    "cliente": "Ricardo Gutiérrez Pineda",
+    "codigoPostal": "86155",
+    "destino": 4,
+    "peso": 17.26,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100864",
+    "cliente": "Mateo Torres Mendoza",
+    "codigoPostal": "19906",
+    "destino": 4,
+    "peso": 17.99,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100865",
+    "cliente": "Emilio Reyes Herrera",
+    "codigoPostal": "83313",
+    "destino": 4,
+    "peso": 18.72,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100866",
+    "cliente": "Paola Luna Cárdenas",
+    "codigoPostal": "89133",
+    "destino": 2,
+    "peso": 19.45,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100867",
+    "cliente": "Daniela Morales Vega",
+    "codigoPostal": "24995",
+    "destino": 2,
+    "peso": 20.18,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100868",
+    "cliente": "Lucía González Torres",
+    "codigoPostal": "20430",
+    "destino": 2,
+    "peso": 20.91,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100869",
+    "cliente": "Isabella Pineda Soto",
+    "codigoPostal": "79498",
+    "destino": 2,
+    "peso": 21.64,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100870",
+    "cliente": "Jorge Gutiérrez Pineda",
+    "codigoPostal": "61249",
+    "destino": 3,
+    "peso": 22.37,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100871",
+    "cliente": "Andrés González Torres",
+    "codigoPostal": "83859",
+    "destino": 3,
+    "peso": 23.1,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100872",
+    "cliente": "Isabella Silva Cabrera",
+    "codigoPostal": "20981",
+    "destino": 4,
+    "peso": 23.83,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100873",
+    "cliente": "Andrea Fuentes Ibarra",
+    "codigoPostal": "91638",
+    "destino": 2,
+    "peso": 24.56,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100874",
+    "cliente": "Daniela Morales Vega",
+    "codigoPostal": "62210",
+    "destino": 1,
+    "peso": 0.79,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100875",
+    "cliente": "Alejandra Luna Cárdenas",
+    "codigoPostal": "02791",
+    "destino": 2,
+    "peso": 1.52,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100876",
+    "cliente": "Gabriel Rivera Navarro",
+    "codigoPostal": "90296",
+    "destino": 3,
+    "peso": 2.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100877",
+    "cliente": "Mateo Herrera León",
+    "codigoPostal": "69242",
+    "destino": 4,
+    "peso": 2.98,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100878",
+    "cliente": "Natalia Rivera Navarro",
+    "codigoPostal": "00238",
+    "destino": 4,
+    "peso": 3.71,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100879",
+    "cliente": "Lucía Pérez Morales",
+    "codigoPostal": "86045",
+    "destino": 3,
+    "peso": 4.44,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100880",
+    "cliente": "Regina Reyes Herrera",
+    "codigoPostal": "60207",
+    "destino": 3,
+    "peso": 5.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100881",
+    "cliente": "Jorge García López",
+    "codigoPostal": "38157",
+    "destino": 1,
+    "peso": 5.9,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100882",
+    "cliente": "Isabella Gutiérrez Pineda",
+    "codigoPostal": "57455",
+    "destino": 1,
+    "peso": 6.63,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100883",
+    "cliente": "Daniel Rivera Navarro",
+    "codigoPostal": "09526",
+    "destino": 3,
+    "peso": 7.36,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100884",
+    "cliente": "Fernando García López",
+    "codigoPostal": "00133",
+    "destino": 4,
+    "peso": 8.09,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100885",
+    "cliente": "Alejandro Cruz Salazar",
+    "codigoPostal": "25550",
+    "destino": 2,
+    "peso": 8.82,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100886",
+    "cliente": "Alejandra Mendoza Aguilar",
+    "codigoPostal": "16017",
+    "destino": 1,
+    "peso": 9.55,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100887",
+    "cliente": "Paola Ortega Luna",
+    "codigoPostal": "49654",
+    "destino": 3,
+    "peso": 10.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100888",
+    "cliente": "Diego Mendoza Aguilar",
+    "codigoPostal": "87197",
+    "destino": 1,
+    "peso": 11.01,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100889",
+    "cliente": "Daniela Silva Cabrera",
+    "codigoPostal": "82901",
+    "destino": 2,
+    "peso": 11.74,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100890",
+    "cliente": "Fernando Pineda Soto",
+    "codigoPostal": "25039",
+    "destino": 4,
+    "peso": 12.47,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100891",
+    "cliente": "Paola Vargas Campos",
+    "codigoPostal": "76856",
+    "destino": 4,
+    "peso": 13.2,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100892",
+    "cliente": "Emilio Fuentes Ibarra",
+    "codigoPostal": "54964",
+    "destino": 4,
+    "peso": 13.93,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100893",
+    "cliente": "Carlos García López",
+    "codigoPostal": "80295",
+    "destino": 4,
+    "peso": 14.66,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100894",
+    "cliente": "Valentina Rivera Navarro",
+    "codigoPostal": "00290",
+    "destino": 2,
+    "peso": 15.39,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100895",
+    "cliente": "Gabriel Martínez Ruiz",
+    "codigoPostal": "56898",
+    "destino": 2,
+    "peso": 16.12,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100896",
+    "cliente": "Alejandro Torres Mendoza",
+    "codigoPostal": "84024",
+    "destino": 2,
+    "peso": 16.85,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100897",
+    "cliente": "Miguel Rivera Navarro",
+    "codigoPostal": "94596",
+    "destino": 4,
+    "peso": 17.58,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100898",
+    "cliente": "Daniel Campos Serrano",
+    "codigoPostal": "22675",
+    "destino": 1,
+    "peso": 18.31,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100899",
+    "cliente": "Diego García López",
+    "codigoPostal": "49106",
+    "destino": 4,
+    "peso": 19.04,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100900",
+    "cliente": "Ximena Silva Cabrera",
+    "codigoPostal": "51742",
+    "destino": 1,
+    "peso": 19.77,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100901",
+    "cliente": "Regina Martínez Ruiz",
+    "codigoPostal": "62711",
+    "destino": 2,
+    "peso": 20.5,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100902",
+    "cliente": "Fernando Silva Cabrera",
+    "codigoPostal": "30743",
+    "destino": 2,
+    "peso": 21.23,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100903",
+    "cliente": "Miguel Rivera Navarro",
+    "codigoPostal": "06011",
+    "destino": 2,
+    "peso": 21.96,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100904",
+    "cliente": "Sebastián Ramírez Castro",
+    "codigoPostal": "57312",
+    "destino": 1,
+    "peso": 22.69,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100905",
+    "cliente": "Daniela Rojas Beltrán",
+    "codigoPostal": "18932",
+    "destino": 4,
+    "peso": 23.42,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100906",
+    "cliente": "Renata Gutiérrez Pineda",
+    "codigoPostal": "32830",
+    "destino": 2,
+    "peso": 24.15,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100907",
+    "cliente": "Isabella Reyes Herrera",
+    "codigoPostal": "93110",
+    "destino": 2,
+    "peso": 24.88,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100908",
+    "cliente": "Daniela Flores Ortega",
+    "codigoPostal": "76911",
+    "destino": 1,
+    "peso": 1.11,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100909",
+    "cliente": "Daniela Gutiérrez Pineda",
+    "codigoPostal": "89184",
+    "destino": 2,
+    "peso": 1.84,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100910",
+    "cliente": "Gabriel Navarro Silva",
+    "codigoPostal": "18076",
+    "destino": 4,
+    "peso": 2.57,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100911",
+    "cliente": "Andrea Rivera Navarro",
+    "codigoPostal": "44776",
+    "destino": 4,
+    "peso": 3.3,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100912",
+    "cliente": "Camila Mendoza Aguilar",
+    "codigoPostal": "07030",
+    "destino": 1,
+    "peso": 4.03,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100913",
+    "cliente": "Ricardo Martínez Ruiz",
+    "codigoPostal": "10608",
+    "destino": 1,
+    "peso": 4.76,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100914",
+    "cliente": "Valentina García López",
+    "codigoPostal": "75797",
+    "destino": 4,
+    "peso": 5.49,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100915",
+    "cliente": "Gabriel Pineda Soto",
+    "codigoPostal": "52973",
+    "destino": 3,
+    "peso": 6.22,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100916",
+    "cliente": "Gabriel González Torres",
+    "codigoPostal": "69675",
+    "destino": 2,
+    "peso": 6.95,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100917",
+    "cliente": "Alejandro Pineda Soto",
+    "codigoPostal": "78169",
+    "destino": 4,
+    "peso": 7.68,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100918",
+    "cliente": "Carlos Ramírez Castro",
+    "codigoPostal": "81624",
+    "destino": 1,
+    "peso": 8.41,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100919",
+    "cliente": "Jorge Silva Cabrera",
+    "codigoPostal": "17735",
+    "destino": 4,
+    "peso": 9.14,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100920",
+    "cliente": "Natalia Pérez Morales",
+    "codigoPostal": "78786",
+    "destino": 4,
+    "peso": 9.87,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100921",
+    "cliente": "Sofía Pineda Soto",
+    "codigoPostal": "51901",
+    "destino": 2,
+    "peso": 10.6,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100922",
+    "cliente": "Regina Martínez Ruiz",
+    "codigoPostal": "11592",
+    "destino": 4,
+    "peso": 11.33,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100923",
+    "cliente": "Andrés Sánchez Flores",
+    "codigoPostal": "04574",
+    "destino": 1,
+    "peso": 12.06,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100924",
+    "cliente": "Jorge Martínez Ruiz",
+    "codigoPostal": "91889",
+    "destino": 3,
+    "peso": 12.79,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100925",
+    "cliente": "Renata Rivera Navarro",
+    "codigoPostal": "06609",
+    "destino": 3,
+    "peso": 13.52,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100926",
+    "cliente": "Fernando López Ramírez",
+    "codigoPostal": "07106",
+    "destino": 4,
+    "peso": 14.25,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100927",
+    "cliente": "Valentina Ortega Luna",
+    "codigoPostal": "69410",
+    "destino": 3,
+    "peso": 14.98,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100928",
+    "cliente": "Diego Luna Cárdenas",
+    "codigoPostal": "61041",
+    "destino": 4,
+    "peso": 15.71,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100929",
+    "cliente": "Sofía González Torres",
+    "codigoPostal": "98192",
+    "destino": 1,
+    "peso": 16.44,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100930",
+    "cliente": "Renata Reyes Herrera",
+    "codigoPostal": "38823",
+    "destino": 1,
+    "peso": 17.17,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100931",
+    "cliente": "Andrea Fuentes Ibarra",
+    "codigoPostal": "19700",
+    "destino": 4,
+    "peso": 17.9,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100932",
+    "cliente": "Andrea Flores Ortega",
+    "codigoPostal": "16417",
+    "destino": 3,
+    "peso": 18.63,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100933",
+    "cliente": "Emilio Martínez Ruiz",
+    "codigoPostal": "12097",
+    "destino": 1,
+    "peso": 19.36,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100934",
+    "cliente": "Eduardo Vega Fuentes",
+    "codigoPostal": "99940",
+    "destino": 1,
+    "peso": 20.09,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100935",
+    "cliente": "Emilio Rojas Beltrán",
+    "codigoPostal": "64317",
+    "destino": 1,
+    "peso": 20.82,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100936",
+    "cliente": "Isabella Pérez Morales",
+    "codigoPostal": "35915",
+    "destino": 4,
+    "peso": 21.55,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100937",
+    "cliente": "Sofía Pineda Soto",
+    "codigoPostal": "58169",
+    "destino": 2,
+    "peso": 22.28,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100938",
+    "cliente": "Daniel Vargas Campos",
+    "codigoPostal": "33043",
+    "destino": 2,
+    "peso": 23.01,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100939",
+    "cliente": "Daniela Fuentes Ibarra",
+    "codigoPostal": "80338",
+    "destino": 1,
+    "peso": 23.74,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100940",
+    "cliente": "Ricardo Vargas Campos",
+    "codigoPostal": "72619",
+    "destino": 4,
+    "peso": 24.47,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100941",
+    "cliente": "Ximena Silva Cabrera",
+    "codigoPostal": "30956",
+    "destino": 1,
+    "peso": 0.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100942",
+    "cliente": "Eduardo Mendoza Aguilar",
+    "codigoPostal": "54637",
+    "destino": 2,
+    "peso": 1.43,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100943",
+    "cliente": "Camila Campos Serrano",
+    "codigoPostal": "39782",
+    "destino": 3,
+    "peso": 2.16,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100944",
+    "cliente": "Camila Hernández Cruz",
+    "codigoPostal": "96002",
+    "destino": 2,
+    "peso": 2.89,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100945",
+    "cliente": "Fernanda Ortega Luna",
+    "codigoPostal": "45606",
+    "destino": 4,
+    "peso": 3.62,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100946",
+    "cliente": "Regina Vega Fuentes",
+    "codigoPostal": "93905",
+    "destino": 3,
+    "peso": 4.35,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100947",
+    "cliente": "Fernando Fuentes Ibarra",
+    "codigoPostal": "42896",
+    "destino": 2,
+    "peso": 5.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100948",
+    "cliente": "Mateo García López",
+    "codigoPostal": "15775",
+    "destino": 3,
+    "peso": 5.81,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100949",
+    "cliente": "Isabella Luna Cárdenas",
+    "codigoPostal": "37718",
+    "destino": 1,
+    "peso": 6.54,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100950",
+    "cliente": "Mariana Pineda Soto",
+    "codigoPostal": "08229",
+    "destino": 4,
+    "peso": 7.27,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100951",
+    "cliente": "Lucía González Torres",
+    "codigoPostal": "93841",
+    "destino": 4,
+    "peso": 8.0,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100952",
+    "cliente": "Fernanda Morales Vega",
+    "codigoPostal": "62906",
+    "destino": 2,
+    "peso": 8.73,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100953",
+    "cliente": "Andrés Vargas Campos",
+    "codigoPostal": "64094",
+    "destino": 3,
+    "peso": 9.46,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100954",
+    "cliente": "Daniela Ramírez Castro",
+    "codigoPostal": "60161",
+    "destino": 1,
+    "peso": 10.19,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100955",
+    "cliente": "Gabriel Martínez Ruiz",
+    "codigoPostal": "94986",
+    "destino": 4,
+    "peso": 10.92,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100956",
+    "cliente": "Jorge Hernández Cruz",
+    "codigoPostal": "96650",
+    "destino": 3,
+    "peso": 11.65,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100957",
+    "cliente": "Alejandra Salazar Díaz",
+    "codigoPostal": "63802",
+    "destino": 4,
+    "peso": 12.38,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100958",
+    "cliente": "Mariana Rivera Navarro",
+    "codigoPostal": "29665",
+    "destino": 1,
+    "peso": 13.11,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100959",
+    "cliente": "Mariana Salazar Díaz",
+    "codigoPostal": "41679",
+    "destino": 4,
+    "peso": 13.84,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100960",
+    "cliente": "Regina González Torres",
+    "codigoPostal": "23831",
+    "destino": 2,
+    "peso": 14.57,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100961",
+    "cliente": "Sofía Salazar Díaz",
+    "codigoPostal": "28987",
+    "destino": 4,
+    "peso": 15.3,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100962",
+    "cliente": "Miguel Flores Ortega",
+    "codigoPostal": "94856",
+    "destino": 1,
+    "peso": 16.03,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100963",
+    "cliente": "Diego Campos Serrano",
+    "codigoPostal": "88886",
+    "destino": 2,
+    "peso": 16.76,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100964",
+    "cliente": "Isabella Hernández Cruz",
+    "codigoPostal": "91988",
+    "destino": 2,
+    "peso": 17.49,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100965",
+    "cliente": "Emilio Navarro Silva",
+    "codigoPostal": "37156",
+    "destino": 3,
+    "peso": 18.22,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100966",
+    "cliente": "Valentina Pérez Morales",
+    "codigoPostal": "48502",
+    "destino": 1,
+    "peso": 18.95,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100967",
+    "cliente": "Jorge Silva Cabrera",
+    "codigoPostal": "32589",
+    "destino": 1,
+    "peso": 19.68,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100968",
+    "cliente": "Daniela López Ramírez",
+    "codigoPostal": "32680",
+    "destino": 1,
+    "peso": 20.41,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100969",
+    "cliente": "Eduardo Morales Vega",
+    "codigoPostal": "88902",
+    "destino": 1,
+    "peso": 21.14,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100970",
+    "cliente": "Fernando Mendoza Aguilar",
+    "codigoPostal": "45487",
+    "destino": 1,
+    "peso": 21.87,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100971",
+    "cliente": "Alejandro Campos Serrano",
+    "codigoPostal": "74558",
+    "destino": 3,
+    "peso": 22.6,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100972",
+    "cliente": "Daniela Hernández Cruz",
+    "codigoPostal": "91436",
+    "destino": 1,
+    "peso": 23.33,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100973",
+    "cliente": "Eduardo Pérez Morales",
+    "codigoPostal": "61909",
+    "destino": 2,
+    "peso": 24.06,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100974",
+    "cliente": "Andrea Fuentes Ibarra",
+    "codigoPostal": "40547",
+    "destino": 2,
+    "peso": 24.79,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100975",
+    "cliente": "Jorge Castillo Rojas",
+    "codigoPostal": "85808",
+    "destino": 4,
+    "peso": 1.02,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100976",
+    "cliente": "Jorge Pineda Soto",
+    "codigoPostal": "90144",
+    "destino": 3,
+    "peso": 1.75,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100977",
+    "cliente": "Daniel Hernández Cruz",
+    "codigoPostal": "95646",
+    "destino": 4,
+    "peso": 2.48,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100978",
+    "cliente": "Ricardo Vega Fuentes",
+    "codigoPostal": "47997",
+    "destino": 2,
+    "peso": 3.21,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100979",
+    "cliente": "Javier Rojas Beltrán",
+    "codigoPostal": "76866",
+    "destino": 3,
+    "peso": 3.94,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100980",
+    "cliente": "Eduardo Hernández Cruz",
+    "codigoPostal": "06467",
+    "destino": 1,
+    "peso": 4.67,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100981",
+    "cliente": "Sofía Martínez Ruiz",
+    "codigoPostal": "65758",
+    "destino": 2,
+    "peso": 5.4,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100982",
+    "cliente": "Paola Flores Ortega",
+    "codigoPostal": "52324",
+    "destino": 4,
+    "peso": 6.13,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100983",
+    "cliente": "Valentina Ortega Luna",
+    "codigoPostal": "48741",
+    "destino": 3,
+    "peso": 6.86,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100984",
+    "cliente": "Regina Cruz Salazar",
+    "codigoPostal": "92039",
+    "destino": 1,
+    "peso": 7.59,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100985",
+    "cliente": "Javier García López",
+    "codigoPostal": "59470",
+    "destino": 2,
+    "peso": 8.32,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100986",
+    "cliente": "Miguel Campos Serrano",
+    "codigoPostal": "01681",
+    "destino": 3,
+    "peso": 9.05,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100987",
+    "cliente": "Sebastián Navarro Silva",
+    "codigoPostal": "67931",
+    "destino": 2,
+    "peso": 9.78,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100988",
+    "cliente": "Lucía Pérez Morales",
+    "codigoPostal": "49428",
+    "destino": 3,
+    "peso": 10.51,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100989",
+    "cliente": "Diego Gutiérrez Pineda",
+    "codigoPostal": "31447",
+    "destino": 1,
+    "peso": 11.24,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100990",
+    "cliente": "Carlos Cruz Salazar",
+    "codigoPostal": "50841",
+    "destino": 1,
+    "peso": 11.97,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100991",
+    "cliente": "Isabella Gutiérrez Pineda",
+    "codigoPostal": "73262",
+    "destino": 3,
+    "peso": 12.7,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100992",
+    "cliente": "Renata Morales Vega",
+    "codigoPostal": "13519",
+    "destino": 1,
+    "peso": 13.43,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100993",
+    "cliente": "Jorge Torres Mendoza",
+    "codigoPostal": "16443",
+    "destino": 3,
+    "peso": 14.16,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100994",
+    "cliente": "Carlos Herrera León",
+    "codigoPostal": "29136",
+    "destino": 2,
+    "peso": 14.89,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100995",
+    "cliente": "Renata Cruz Salazar",
+    "codigoPostal": "72909",
+    "destino": 3,
+    "peso": 15.62,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-100996",
+    "cliente": "Javier Silva Cabrera",
+    "codigoPostal": "94507",
+    "destino": 2,
+    "peso": 16.35,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100997",
+    "cliente": "Diego Vega Fuentes",
+    "codigoPostal": "62736",
+    "destino": 3,
+    "peso": 17.08,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100998",
+    "cliente": "Miguel Ortega Luna",
+    "codigoPostal": "99885",
+    "destino": 4,
+    "peso": 17.81,
+    "urgencia": "Estandar"
+  },
+  {
+    "guia": "EX-100999",
+    "cliente": "Natalia Campos Serrano",
+    "codigoPostal": "07949",
+    "destino": 4,
+    "peso": 18.54,
+    "urgencia": "Express"
+  },
+  {
+    "guia": "EX-101000",
+    "cliente": "Sofía López Ramírez",
+    "codigoPostal": "26633",
+    "destino": 4,
+    "peso": 19.27,
+    "urgencia": "Estandar"
+  }
+]
